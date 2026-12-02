@@ -4197,10 +4197,34 @@ apu a decrarai/narai cosas cuadas (fintzas) de candu est nàsciu su mundu.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>14,15&lt;s0/&gt;Uno dei commensali, avendo udito ciò, gli disse: "Beato chi mangerà il pane nel regno di Dio!".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171101Z" creationid="giuan" creationdate="20261202T171101Z">
+        <seg>14,15 Unu de is chi fiant in sa mesa, intèndiu cussu, dd’iat narau: «Biau su chi at a papai pani in su rennu de Deus!».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>14,16&lt;s0/&gt;Gesù rispose: "Un uomo diede una grande cena e fece molti inviti.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171109Z" creationid="giuan" creationdate="20261202T171109Z">
+        <seg>14,16 Gesùs iat arrespostu: «Un’omini iat fatu una grandu cena e iat cumbidau a medas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>14,16&lt;s0/&gt;Ma Gesù rispose: "Non occorre che vadano; date loro voi stessi da mangiare".</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260501T140822Z" creationid="giuan" creationdate="20260501T140822Z">
         <seg>14,16 Ma Gesùs iat arrespustu: «No nci at abbisòngiu chi andint; donaide·ddis bosàterus etotu a papai».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>14,17&lt;s0/&gt;All'ora della cena, mandò il suo servo a dire agli invitati: Venite, è pronto.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171139Z" creationid="giuan" creationdate="20261202T171139Z">
+        <seg>14,17 A s’ora de sa cena, iat mandau a su tzeracu suu a narai a is cumbidaus: “Benei ca gei est totu prontu”. 17</seg>
       </tuv>
     </tu>
     <tu>
@@ -4221,11 +4245,27 @@ apu a decrarai/narai cosas cuadas (fintzas) de candu est nàsciu su mundu.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>14,18&lt;s0/&gt;Ma tutti, all'unanimità, cominciarono a scusarsi.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171148Z" creationid="giuan" creationdate="20261202T171148Z">
+        <seg>14,18 Ma totus, unu in fatu a s'àteru, iant cumentzau a si scusai.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>14,19&lt;s0/&gt;E dopo aver ordinato alla folla di sedersi sull'erba, prese i cinque pani e i due pesci e, alzati gli occhi al cielo, pronunziò la benedizione, spezzò i pani e li diede ai discepoli e i discepoli li distribuirono alla folla.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260914T161352Z" creationid="giuan" creationdate="20260501T140906Z">
         <seg>14,19 E a pustis chi iat cumandau a sa genti a si sètziri asuba de s'erba, iat pigau is cincu panis e is duus piscis, iat artziau is ogus a celu, iat beneixu, iat pratziu is panis e ddus iat donaus a is discìpulus e is discìpulus ddus iant aportus a sa genti.
 </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>14,19&lt;s0/&gt;Un altro disse: Ho comprato cinque paia di buoi e vado a provarli; ti prego, considerami&lt;s1/&gt;giustificato.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171206Z" creationid="giuan" creationdate="20261202T171206Z">
+        <seg>14,19 Un’àteru iat narau: "Apu comporau cincu giuùs de bois e andu a ddus provai; ti pregu, cunsìdera·mì scusau".</seg>
       </tuv>
     </tu>
     <tu>
@@ -4265,11 +4305,35 @@ apu a decrarai/narai cosas cuadas (fintzas) de candu est nàsciu su mundu.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>14,20&lt;s0/&gt;Un altro disse: Ho preso moglie e perciò non posso venire.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171228Z" creationid="giuan" creationdate="20261202T171228Z">
+        <seg>14,20 Un’àteru ddi iat narau: “Mi seu cojau e po cussu no potzu bènniri”.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>14,21&lt;s0/&gt;Al suo ritorno il servo riferì tutto questo al padrone.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171238Z" creationid="giuan" creationdate="20261202T171238Z">
+        <seg>14,21 E torrau su tzeracu iat contau custas cosas a su meri.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>14,21&lt;s0/&gt;Quelli che avevano mangiato erano circa cinquemila uomini, senza contare le donne e i bambini.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260501T141245Z" creationid="giuan" creationdate="20260501T141245Z">
         <seg>14,21 Is chi iant papau fiant unus cincu milla òminis, chene pònniri in contu is fèminas e is pipius.
 </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>14,22&lt;s0/&gt;Il servo disse: Signore, è stato fatto come hai ordinato, ma c'è ancora posto.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171308Z" creationid="giuan" creationdate="20261202T171308Z">
+        <seg>14,22 Su tzeracu ddi iat narau: “Sennori, fatu est su chi as cumandau, ma ddoi at ancora logu”.</seg>
       </tuv>
     </tu>
     <tu>
@@ -4290,10 +4354,34 @@ apu a decrarai/narai cosas cuadas (fintzas) de candu est nàsciu su mundu.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>14,23&lt;s0/&gt;Il padrone allora disse al servo: Esci per le strade e lungo le siepi, spingili a entrare, perché&lt;s1/&gt;la mia casa si riempia.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171323Z" creationid="giuan" creationdate="20261202T171323Z">
+        <seg>14,23 E su meri ddi iat narau a su tzeracu “Bessi·nci a is arrugas e oru·oru de is cresuras, apreta·ddus a intrai, po chi domu mia si prengat”.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>14,24&lt;s0/&gt;La barca intanto distava già qualche miglio da terra ed era agitata dalle onde, a causa del vento contrario.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260716T094348Z" creationid="giuan" creationdate="20260501T141436Z">
         <seg>14,24 Sa barca in s'ora nci fiat giai atesu mìllias meda de terra e fiant trumbullendide·dda is undas, ca fiat tirendi bentu contra.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>14,24&lt;s0/&gt;Perché vi dico: Nessuno di quegli uomini che erano stati invitati assaggerà la mia cena".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171336Z" creationid="giuan" creationdate="20261202T171336Z">
+        <seg>14,24 Ca bosi naru: “Mancunu de cussus òminis, chi fiant stètius cumbidaus, at a tastai sa cena mia”.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>14,25&lt;s0/&gt;Siccome molta gente andava con lui, egli si voltò e disse:</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171344Z" creationid="giuan" creationdate="20261202T171344Z">
+        <seg>14,25 E sigomenti genti meda fiat andendi impari a issu, si fiat furriau e ddis iat narau:</seg>
       </tuv>
     </tu>
     <tu>
@@ -4306,10 +4394,26 @@ apu a decrarai/narai cosas cuadas (fintzas) de candu est nàsciu su mundu.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>14,26&lt;s0/&gt;"Se uno viene a me e non odia suo padre, sua madre, la moglie, i figli, i fratelli, le sorelle e&lt;s1/&gt;perfino la propria vita, non può essere mio discepolo.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171358Z" creationid="giuan" creationdate="20261202T171358Z">
+        <seg>14,26 «Si unu benit a mei e no òdiat a su babbu, a sa mama, a sa mulleri, a is fillus, a is fradis, a is sorris e fintzas a sa vida sua, no podit èssiri discìpulu miu.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>14,26&lt;s0/&gt;I discepoli, nel vederlo camminare sul mare, furono turbati e dissero: "È un fantasma" e si misero a gridare dalla paura.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260910T070611Z" creationid="giuan" creationdate="20260501T141515Z">
         <seg>14,26 Is discìpulus, biendide·ddu caminendi a pitzus de s'àcua, si ndi fiant atzicaus e iant narau: «Est una pantàsima» e iant atacau a aboxinai po sa timoria.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>14,27&lt;s0/&gt;Chi non porta la propria croce e non viene dietro di me, non può essere mio discepolo.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171406Z" creationid="giuan" creationdate="20261202T171406Z">
+        <seg>14,27 Chini no bàliat sa gruxi sua e mi no ponit infatu, no podit èssiri discìpulu miu</seg>
       </tuv>
     </tu>
     <tu>
@@ -15585,6 +15689,14 @@ issu t'at a aprontai su caminu.</seg>
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>Allora il padrone di casa, irritato,&lt;s1/&gt;disse al servo: Esci subito per le piazze e per le vie della città e conduci qui poveri, storpi,&lt;s2/&gt;ciechi e zoppi.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171257Z" creationid="giuan" creationdate="20261202T171257Z">
+        <seg>Tandu su meri de domu, inchietu, ddi iat narau: "Bessi·luegus a is pratzas e a is arrugas de sa citadi e beti·ndi a innoi pòburus, strupiaus, tzurpus e tzopus”.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>Allora il re disse alla ragazza: «Chiedimi quello che vuoi e io te lo darò». &lt;t3/&gt;23&lt;t4/&gt; E le fece questo giuramento: «Qualsiasi cosa mi chiederai, te la darò, fosse anche la metà del mio regno». &lt;t5/&gt;24&lt;t6/&gt; La ragazza uscì e disse alla madre: «Che cosa devo chiedere?».</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260107T092651Z" creationid="BRUNA" creationdate="20251008T145027Z">
@@ -17583,6 +17695,14 @@ De sa buca de is pipius e de is creaduras t'as procurau una làudi?/alabantza?»
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260730T091920Z" creationid="giuan" creationdate="20260730T091920Z">
         <seg>Su frùmini nci fiat atumbau contras e luegu ndi fiat arruta; e su sciùsciu de cussa domu fiat stètiu mannu. </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>Il primo disse: Ho comprato un campo e devo&lt;s1/&gt;andare a vederlo; ti prego, considerami giustificato.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261202T171157Z" creationid="giuan" creationdate="20261202T171157Z">
+        <seg>Su primu ddi iat narau: "Apu comporau unu terra e depu andai a dda biri; ti pregu, cunsìdera·mì scusau".</seg>
       </tuv>
     </tu>
     <tu>
