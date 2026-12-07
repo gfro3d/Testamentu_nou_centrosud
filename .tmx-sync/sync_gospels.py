@@ -8,6 +8,7 @@ import re
 import sys
 import time
 import zipfile
+import unicodedata
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
@@ -19,6 +20,21 @@ KNOWN_OMISSIONS = {"Mc7,16", "Mc9,44", "Mc9,46", "Mc11,26", "Mc15,28"}
 
 class SyncError(Exception):
     pass
+
+
+def normalized_label(value):
+    return "".join(c for c in unicodedata.normalize("NFD", value.casefold())
+                   if unicodedata.category(c) != "Mn")
+
+def excluded_personal_draft(name):
+    return bool(re.search(r"\b(?:carminu|carmine)\b", normalized_label(name)))
+
+def approved_control_document(name, text=""):
+    if excluded_personal_draft(name):
+        return False
+    # Folder membership is not approval. Only explicit document labels qualify.
+    labels = normalized_label(name + "\n" + "\n".join(text.splitlines()[:12]))
+    return bool(re.search(r"\bcontroll\w*\s+(?:de\s+(?:sa\s+)?)?teolog\w*\b", labels))
 
 def normal(text):
     return re.sub(r"\s+", " ", text).strip()
@@ -268,14 +284,21 @@ def run(config, credentials, variant):
             continue
         files = drive.children(control_id)
         chapter_files = {}
+        chapter_texts = {}
         for f in files:
+            if excluded_personal_draft(f["name"]):
+                continue
             match = re.search(r"(?:\bcap\.?\s*|\b(?:Matteo|Marco|Luca|Giovanni|Giuanne)\s+)(\d+)\b", f["name"], re.I)
             if not match:
                 continue
             chapter = int(match[1])
+            source_text = drive.read(f)
+            if not approved_control_document(f["name"], source_text):
+                continue
             if chapter in chapter_files:
                 raise SyncError("Più fonti per lo stesso capitolo.")
             chapter_files[chapter] = f
+            chapter_texts[chapter] = source_text
         if not chapter_files:
             raise SyncError("Cartella di controllo senza capitoli leggibili.")
         italian_text = drive.read(drive.document(book["italian_file_id"]))
@@ -290,7 +313,7 @@ def run(config, credentials, variant):
         for chapter, item in sorted(chapter_files.items()):
             if chapter not in italian:
                 raise SyncError("Capitolo senza corrispondente italiano.")
-            chapter_text = drive.read(item)
+            chapter_text = chapter_texts[chapter]
             if is_unfilled_template(chapter_text, chapter):
                 problems.append(f"{prefix}{chapter}: modello senza traduzione; capitolo non aggiunto.")
                 continue
