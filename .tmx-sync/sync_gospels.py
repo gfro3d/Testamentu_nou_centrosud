@@ -269,7 +269,7 @@ def run(config, credentials, variant):
         files = drive.children(control_id)
         chapter_files = {}
         for f in files:
-            match = re.search(r"\bcap\.\s*(\d+)", f["name"], re.I)
+            match = re.search(r"(?:\bcap\.?\s*|\b(?:Matteo|Marco|Luca|Giovanni|Giuanne)\s+)(\d+)\b", f["name"], re.I)
             if not match:
                 continue
             chapter = int(match[1])
