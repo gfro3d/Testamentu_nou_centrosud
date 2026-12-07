@@ -1,0 +1,519 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tmx version="1.4">
+  <header creationtool="crea-tmx-vangeli" creationtoolversion="1.0" segtype="paragraph" o-tmf="PlainText" adminlang="it-IT" srclang="it-IT" datatype="PlainText">
+    <prop type="x-target-variant">centro_sud</prop>
+    <note>Giovanni capitolo 1 completo: 51 versetti.</note>
+  </header>
+  <body>
+    <tu tuid="Gv1_1">
+      <prop type="x-reference">Gv1,1</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,1 In principio era il Verbo, il Verbo era presso Dio e il Verbo era Dio.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,1 In printzìpiu fiat su Verbu, e su Verbu fiat cun Deus, e su Verbu fiat Deus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_2">
+      <prop type="x-reference">Gv1,2</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,2 Egli era in principio presso Dio:</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,2 Custu fiat in printzìpiu cun Deus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_3">
+      <prop type="x-reference">Gv1,3</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,3 tutto è stato fatto per mezzo di lui, e senza di lui niente è stato fatto di tutto ciò che esiste.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,3 Totu s'est fatu po mesu de issu, e chene issu no s'est fata mancu una cosa, de su chi s'est fatu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_4">
+      <prop type="x-reference">Gv1,4</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,4 In lui era la vita e la vita era la luce degli uomini;</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,4 In issu fiat sa vida e sa vida fiat sa luxi de is òminis;</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_5">
+      <prop type="x-reference">Gv1,5</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,5 la luce splende nelle tenebre, ma le tenebre non l'hanno accolta.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,5 e sa luxi in su scuriu luxit, e su scuriu no dd'at binta.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_6">
+      <prop type="x-reference">Gv1,6</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,6 Venne un uomo mandato da Dio e il suo nome era Giovanni.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,6 Ddoi est stètiu un'òmini missu de Deus; su nòmini suu fiat Giuanni.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_7">
+      <prop type="x-reference">Gv1,7</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,7 Egli venne come testimone per rendere testimonianza alla luce, perché tutti credessero per mezzo di lui.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,7 Issu fiat bènniu po testimonia, po testimoniai de sa luxi, po chi totus creessint po mesu de issu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_8">
+      <prop type="x-reference">Gv1,8</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,8 Egli non era la luce, ma doveva render testimonianza alla luce.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,8 No fiat issu sa luxi, ma fiat bènniu po testimoniai de sa luxi.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_9">
+      <prop type="x-reference">Gv1,9</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,9 Veniva nel mondo la luce vera, quella che illumina ogni uomo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,9 Beniat a su mundu sa luxi bera, sa chi alluxentat a ònnia òmini.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_10">
+      <prop type="x-reference">Gv1,10</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,10 Egli era nel mondo, e il mondo fu fatto per mezzo di lui, eppure il mondo non lo riconobbe.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,10 Issu fiat in su mundu, e su mundu s'est fatu po mesu de issu, e su mundu no dd'at connotu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_11">
+      <prop type="x-reference">Gv1,11</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,11 Venne fra la sua gente, ma i suoi non l'hanno accolto.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,11 Est bènniu a domu sua, ma is suus no dd'ant arriciu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_12">
+      <prop type="x-reference">Gv1,12</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,12 A quanti però l'hanno accolto, ha dato potere di diventare figli di Dio: a quelli che credono nel suo nome,</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,12 Ma a totus is chi dd'ant arriciu, ddis at donau su poderi de si fàiri fillus de Deus: a is chi creint in su nòmini suu,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_13">
+      <prop type="x-reference">Gv1,13</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,13 i quali non da sangue, né da volere di carne, né da volere di uomo, ma da Dio sono stati generati.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,13 chi no de sànguni, ni de voluntadi de carri, ni de voluntadi de òmini, ma de Deus funt nàscius.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_14">
+      <prop type="x-reference">Gv1,14</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,14 E il Verbo si fece carne e venne ad abitare in mezzo a noi; e noi vedemmo la sua gloria, gloria come di unigenito dal Padre, pieno di grazia e di verità.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,14 E su Verbu s'est fatu carri e s'est aposentau in mesu a nosu; e nosu eus cuntemplau sa glòria sua, glòria cumenti de su Fillu Ùnicu (chi ddi bènit) de su Babbu, prenu de gràtzia e de beridadi.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_15">
+      <prop type="x-reference">Gv1,15</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,15 Giovanni gli rende testimonianza e grida: "Ecco l'uomo di cui io dissi: Colui che viene dopo di me mi è passato avanti, perché era prima di me".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,15 Giuanni testimoniat de issu e aboxinat narendi: «Fiat de issu chi naraia: "Su chi benit a pustis de mei mi nci est passau ananti, ca fiat innantis de mei"».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_16">
+      <prop type="x-reference">Gv1,16</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,16 Dalla sua pienezza noi tutti abbiamo ricevuto e grazia su grazia.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,16 Ca de sa prenesa sua nosu totus eus arriciu, e gràtzia asuba de gràtzia.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_17">
+      <prop type="x-reference">Gv1,17</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,17 Perché la legge fu data per mezzo di Mosè, la grazia e la verità vennero per mezzo di Gesù Cristo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,17 Ca sa Lei est stètia donada po mesu de Mosè; sa gràtzia e sa beridadi funt bènnias po mesu de Gesùs Cristu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_18">
+      <prop type="x-reference">Gv1,18</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,18 Dio nessuno l'ha mai visto: proprio il Figlio unigenito, che è nel seno del Padre, lui lo ha rivelato.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,18 A Deus nemus dd'at mai bistu: su Fillu Ùnicu, chi est Deus e est in su sinu de su Babbu, est issu chi dd'at fatu connòsciri.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_19">
+      <prop type="x-reference">Gv1,19</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,19 E questa è la testimonianza di Giovanni, quando i Giudei gli inviarono da Gerusalemme sacerdoti e leviti a interrogarlo: "Chi sei tu?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,19 E custa est sa testimonia de Giuanni, candu is giudeus ddi iant mandau de Gerusalemmi a sacerdotus e levitas po ddi preguntai: «Tui chini ses?».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_20">
+      <prop type="x-reference">Gv1,20</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,20 Egli confessò e non negò, e confessò: "Io non sono il Cristo".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,20 E issu iat cunfessau e no iat negau, e iat cunfessau: «Deu no seu su Cristu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_21">
+      <prop type="x-reference">Gv1,21</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,21 Allora gli chiesero: "Che cosa dunque? Sei Elia?". Rispose: "Non lo sono". "Sei tu il profeta?". Rispose: "No".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,21 E ddi iant preguntau: «E ita duncas? Tui Elias ses?». E iat narau: «No seu». «Tui su profeta ses?». E iat arrespustu: «No».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_22">
+      <prop type="x-reference">Gv1,22</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,22 Gli dissero dunque: "Chi sei? Perché possiamo dare una risposta a coloro che ci hanno mandato. Che cosa dici di te stesso?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,22 Duncas ddi iant narau: «Chini ses? Po chi doneus un'arrespusta a is chi nos’ant mandau. Ita naras de tui matessi?».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_23">
+      <prop type="x-reference">Gv1,23</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,23 Rispose: "Io sono voce di uno che grida nel deserto: Preparate la via del Signore, come disse il profeta Isaia".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,23 Iat narau: «Deu seu boxi de unu aboxinendi in su desertu: "Aderetzai su caminu de su Sennori", cumenti at narau su profeta Isaia».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_24">
+      <prop type="x-reference">Gv1,24</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,24 Essi erano stati mandati da parte dei farisei.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,24 E ddus iant mandaus is fariseus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_25">
+      <prop type="x-reference">Gv1,25</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,25 Lo interrogarono e gli dissero: "Perché dunque battezzi se tu non sei il Cristo, né Elia, né il profeta?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,25 E dd'iant preguntau: «Poita duncas bàtias, si tui no ses su Cristu, ni Elia, ni su profeta?».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_26">
+      <prop type="x-reference">Gv1,26</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,26 Giovanni rispose loro: "Io battezzo con acqua, ma in mezzo a voi sta uno che voi non conoscete,</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,26 Giuanni ddis iat arrespustu narendi: «Deu bàtiu cun àcua; in mesu de bosàterus ddoi at unu chi bosàterus no connosceis,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_27">
+      <prop type="x-reference">Gv1,27</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,27 uno che viene dopo di me, al quale io non son degno di sciogliere il legaccio del sandalo".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,27 su/unu chi benit a pustis de mei, chi deu no seu dìnniu de ndi ddi scapiai sa corria de su sàndulu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_28">
+      <prop type="x-reference">Gv1,28</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,28 Questo avvenne in Betània, al di là del Giordano, dove Giovanni stava battezzando.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,28 Custu fiat acuntèssiu in Betània, addei/a s’àtera ala de su Giordanu, innui Giuanni fiat batiendi.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_29">
+      <prop type="x-reference">Gv1,29</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,29 Il giorno dopo, Giovanni vedendo Gesù venire verso di lui disse: "Ecco l'agnello di Dio, ecco colui che toglie il peccato del mondo!</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,29 Sa dii infatu Giuanni iat bistu a Gesùs chi fiat benendi faci a issu e iat narau: «Ecu s’angioni de Deus, su chi ndi bogat su pecau de su mundu!</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_30">
+      <prop type="x-reference">Gv1,30</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,30 Ecco colui del quale io dissi: Dopo di me viene un uomo che mi è passato avanti, perché era prima di me.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,30 Custu est su de chini naraia deu: “A pustis de mei benit un’òmini chi mi nci est passau ananti, ca fiat innantis de mei”.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_31">
+      <prop type="x-reference">Gv1,31</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,31 Io non lo conoscevo, ma sono venuto a battezzare con acqua perché egli fosse fatto conoscere a Israele".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,31 E deu no ddu connoscia, ma po chi issu fessit manifestau a Israeli, po custu seu bènniu a batiai cun àcua».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_32">
+      <prop type="x-reference">Gv1,32</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,32 Giovanni rese testimonianza dicendo: "Ho visto lo Spirito scendere come una colomba dal cielo e posarsi su di lui.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,32 Giuanni iat donau testimonia narendi: «Apu bistu a su Spìridu calendi de celu che a una columba, e est abarrau asuba sua.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_33">
+      <prop type="x-reference">Gv1,33</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,33 Io non lo conoscevo, ma chi mi ha inviato a battezzare con acqua mi aveva detto: L'uomo sul quale vedrai scendere e rimanere lo Spirito è colui che battezza in Spirito Santo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,33 E deu no ddu connoscia, ma su chi m'at mandau a batiai cun àcua, issu m'at narau: "Cussu asuba de chini as a biri su Spìridu calendi e abarrendi, issu est su chi bàtiat cun Spìridu Santu".</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_34">
+      <prop type="x-reference">Gv1,34</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,34 E io ho visto e ho reso testimonianza che questi è il Figlio di Dio".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,34 E deu apu bistu e apu donau testimonia ca custu est su Fillu de Deus».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_35">
+      <prop type="x-reference">Gv1,35</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,35 Il giorno dopo Giovanni stava ancora là con due dei suoi discepoli</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,35 Sa dii infatu Giuanni fiat torra innia cun duus de is discìpulus suus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_36">
+      <prop type="x-reference">Gv1,36</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,36 e, fissando lo sguardo su Gesù che passava, disse: "Ecco l'agnello di Dio!".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,36 e, castiendi cun atentu a Gesùs chi fiat passendi, iat narau:«Ecu s’angioni de Deus!»</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_37">
+      <prop type="x-reference">Gv1,37</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,37 E i due discepoli, sentendolo parlare così, seguirono Gesù.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,37 E is duus discìpulus suus dd’iant intèndiu fueddai e iant postu infatu a Gesùs.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_38">
+      <prop type="x-reference">Gv1,38</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,38 Gesù allora si voltò e, vedendo che lo seguivano, disse: "Che cercate?". Gli risposero: "Rabbi (che significa maestro), dove abiti?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,38 Gesùs insaras si fiat furriau e, biendi ca ddi poniant infatu, ddis iat narau: «Ita circais/ita seis circhendi?». Ddi iant arrespustu: «Rabbi (chi bolit narai Maistu), aundi abarras?».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_39">
+      <prop type="x-reference">Gv1,39</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,39 Disse loro: "Venite e vedrete". Andarono dunque e videro dove abitava e quel giorno si fermarono presso di lui; erano circa le quattro del pomeriggio.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,39 Ddis iat narau: «Benei e eis a biri». Tandu fiant andaus e iant bistu innui abarràt e cussa/sa dii fiant abarraus cun issu; fiant prus o mancui is cuatru de a merì.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_40">
+      <prop type="x-reference">Gv1,40</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,40 Uno dei due che avevano udito le parole di Giovanni e lo avevano seguito, era Andrea, fratello di Simon Pietro.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,40 Unu de is duus chi iant intèndiu a Giuanni e chi dd’iant postu infatu, fiat Andria, su fradi de Simoni Pedru.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_41">
+      <prop type="x-reference">Gv1,41</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,41 Egli incontrò per primo suo fratello Simone, e gli disse: "Abbiamo trovato il Messia (che significa il Cristo)"</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,41 Po primu iat agatau a su fradi, Simoni, e ddi iat narau: «Eus agatau a su Messia (chi bolit narai Cristu)»</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_42">
+      <prop type="x-reference">Gv1,42</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,42 e lo condusse da Gesù. Gesù, fissando lo sguardo su di lui, disse: "Tu sei Simone, il figlio di Giovanni; ti chiamerai Cefa (che vuol dire Pietro)".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,42 e nci dd’iat portau a Gesùs. Gesùs, castiendide·ddu cun atentu (a Simoni) iat narau: «Tui ses Simoni, su fillu de Giuanni; t'ant a narai Cefa (chi bolit narai Pedru)».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_43">
+      <prop type="x-reference">Gv1,43</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,43 Il giorno dopo Gesù aveva stabilito di partire per la Galilea; incontrò Filippo e gli disse: "Seguimi".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,43 Sa dii a pustis Gesùs iat bòfiu partiri/mòviri a Galilea; iat agatau a Filipu e ddi iat narau: «Poni·mì in infatu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_44">
+      <prop type="x-reference">Gv1,44</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,44 Filippo era di Betsàida, la città di Andrea e di Pietro.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,44 E Filipu fiat de Betsàida, sa citadi de Andria e de Pedru.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_45">
+      <prop type="x-reference">Gv1,45</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,45 Filippo incontrò Natanaèle e gli disse: "Abbiamo trovato colui del quale hanno scritto Mosè nella Legge e i Profeti, Gesù, figlio di Giuseppe di Nazaret".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,45 Filipu iat agatau a Natanaele e ddi iat narau: «Eus agatau a cussu de chini ndi ant scritu Mosè in sa Lei e is Profetas, a Gesùs, fillu de Giusepi, su de Nazaret».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_46">
+      <prop type="x-reference">Gv1,46</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,46 Natanaèle esclamò: "Da Nazaret può mai venire qualcosa di buono?". Filippo gli rispose: "Vieni e vedi".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,46 E Natanaele ddi iat narau: «De Nazaret calincuna cosa de bonu ndi podit bessiri?». Filipu ddi iat narau: «Beni e bii».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_47">
+      <prop type="x-reference">Gv1,47</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,47 Gesù intanto, visto Natanaèle che gli veniva incontro, disse di lui: "Ecco davvero un Israelita in cui non c'è falsità".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,47 Gesùs iat bistu a Natanaele benendi a innui fiat issu e iat narau de issu: «Ecu un'israelita de aberus, chi no tenit ingannu/chi in issu/ no ddoi at ingannu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_48">
+      <prop type="x-reference">Gv1,48</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,48 Natanaèle gli domandò: "Come mi conosci?". Gli rispose Gesù: "Prima che Filippo ti chiamasse, io ti ho visto quando eri sotto il fico".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,48 Natanaele ddi iat narau: «Cumenti/De innui mi connoscis?». Gesùs ddi iat arrespustu: «Innantis chi Filipu ti tzerriessit, t'apu bistu candu fias asuta de sa mata de sa figu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_49">
+      <prop type="x-reference">Gv1,49</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,49 Gli replicò Natanaèle: "Rabbi, tu sei il Figlio di Dio, tu sei il re d'Israele!".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,49 Natanaele ddi iat arrespustu: «Rabbì, tui ses su Fillu de Deus, tui ses su rei/Rei de Israeli!».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_50">
+      <prop type="x-reference">Gv1,50</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,50 Gli rispose Gesù: "Perché ti ho detto che ti avevo visto sotto il fico, credi? Vedrai cose maggiori di queste!".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,50 Gesùs ddi iat arrespustu: «Poita ca t'apu narau ca t'apu bistu asuta de sa mata de sa figu, creis? As a biri cosas prus mannas de custas!».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv1_51">
+      <prop type="x-reference">Gv1,51</prop>
+      <prop type="x-target-variant">centro_sud</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv1,51 Poi gli disse: "In verità, in verità vi dico: vedrete il cielo aperto e gli angeli di Dio salire e scendere sul Figlio dell'uomo".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv1,51 E ddi iat narau: «In beridadi, in beridadi a bosi naru: eis a biri su celu abertu e is àngiulus de Deus artziendi e calendi asuba de su Fillu de s'òmini».</seg>
+      </tuv>
+    </tu>
+  </body>
+</tmx>
