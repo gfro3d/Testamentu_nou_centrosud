@@ -23,7 +23,7 @@ class SyncError(Exception):
 
 
 def normalized_label(value):
-    return "".join(c for c in unicodedata.normalize("NFD", value.casefold())
+    return "".join(c for c in unicodedata.normalize("NFD", value.casefold().replace("_", " "))
                    if unicodedata.category(c) != "Mn")
 
 def excluded_personal_draft(name):
@@ -90,6 +90,30 @@ def split_blocks(records):
     starts = [i for i, r in enumerate(records) if r["verse"] == 1 and
               len(normal(r["text"])) >= 40 and meaningful(r["text"])]
     return [records[a:b] for a, b in zip(starts, starts[1:] + [len(records)])]
+
+
+
+def strip_formatting_footer(text):
+    return re.sub(
+        r"\n\s*times new roman 12\s*\ninterlinea singola\s*\n"
+        r"spazio prima del paragrafo: nudda\s*\n"
+        r"spazio dopo il paragrafo: nudda\s*$", "", text, flags=re.I)
+
+def translation_blocks(records):
+    # Reviewed parallel documents can alternate both variants verse by verse.
+    if len(records) >= 2 and len(records) % 2 == 0:
+        pairs = list(zip(records[::2], records[1::2]))
+        if all((a["chapter"], a["verse"]) == (b["chapter"], b["verse"])
+               for a, b in pairs):
+            left, right = records[::2], records[1::2]
+            refs = [(r["chapter"], r["verse"]) for r in left]
+            if refs != sorted(set(refs)):
+                raise SyncError("Sequenza dei versetti paralleli ambigua.")
+            # Validate labels independently from position.
+            if variant_of(left) == variant_of(right):
+                raise SyncError("Varianti parallele non distinguibili.")
+            return [left, right]
+    return split_blocks(records)
 
 def unique_map(records):
     result = {}
@@ -288,7 +312,7 @@ def run(config, credentials, variant):
         for f in files:
             if excluded_personal_draft(f["name"]):
                 continue
-            match = re.search(r"(?:\bcap\.?\s*|\b(?:Matteo|Marco|Luca|Giovanni|Giuanne)\s+)(\d+)\b", f["name"], re.I)
+            match = re.search(r"(?:\bcap\.?\s*|\b(?:Matteo|Marco|Luca|Giovanni|Giuanne)\s+)(\d+)\b", f["name"].replace("_", " "), re.I)
             if not match:
                 continue
             chapter = int(match[1])
@@ -313,11 +337,11 @@ def run(config, credentials, variant):
         for chapter, item in sorted(chapter_files.items()):
             if chapter not in italian:
                 raise SyncError("Capitolo senza corrispondente italiano.")
-            chapter_text = chapter_texts[chapter]
+            chapter_text = strip_formatting_footer(chapter_texts[chapter])
             if is_unfilled_template(chapter_text, chapter):
                 problems.append(f"{prefix}{chapter}: modello senza traduzione; capitolo non aggiunto.")
                 continue
-            blocks = split_blocks(markers(chapter_text))
+            blocks = translation_blocks(markers(chapter_text))
             if not 1 <= len(blocks) <= 2:
                 raise SyncError(f"{prefix}{chapter}: blocchi di traduzione non riconosciuti.")
             by_variant = {}
