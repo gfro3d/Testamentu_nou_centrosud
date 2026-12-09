@@ -5626,10 +5626,26 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>16,6&lt;s0/&gt;Tu quanto devi al mio padrone?</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T061931Z" creationid="giuan" creationdate="20261209T061931Z">
+        <seg>«Tui cantu ddi depis a su meri miu?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>16,7&lt;s0/&gt;Ma essi parlavano tra loro e dicevano: "Non abbiamo preso il pane!".</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260513T145247Z" creationid="giuan" creationdate="20260513T145247Z">
         <seg>16,7 Ma issus arrexonendi impari narendi: «No eus ingortu  pani!».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,7&lt;s0/&gt;Poi disse a un altro: Tu quanto devi?</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062228Z" creationid="giuan" creationdate="20261209T062228Z">
+        <seg>16,7 A pustis iat narau a un’àteru: «E tui cantu ddi depis?». E dd’iat narau: “Piga s’arretzida tua e scrii otanta”.</seg>
       </tuv>
     </tu>
     <tu>
@@ -17882,6 +17898,14 @@ De sa buca de is pipius e de is creaduras t'as procurau una làudi?/alabantza?»
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>Gli disse: Prendi la tua&lt;s1/&gt;ricevuta, siediti e scrivi subito cinquanta.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062009Z" creationid="giuan" creationdate="20261209T062009Z">
+        <seg>Dd’iat narau: “Piga s’arretzida tua, setzi·tì e scrii luegu cincuanta”.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>Gli dissero: «Dobbiamo andar noi a comprare duecento denari di pane e dare loro da mangiare?». &lt;t9/&gt;38&lt;t10/&gt; Ma egli replicò loro: «Quanti pani avete?</seg>
       </tuv>
       <tuv lang="sc" changeid="BRUNA" changedate="20251117T100548Z" creationid="BRUNA" creationdate="20251008T150054Z">
@@ -19185,6 +19209,14 @@ e issu at a annuntziai sa giustìtzia a is natzionis.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260530T073054Z" creationid="giuan" creationdate="20260530T073054Z">
         <seg>E duncas su chi Deus at auniu, s'òmini no ddu scrobit».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>Quello rispose: Cento barili d'olio.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062004Z" creationid="giuan" creationdate="20261209T062004Z">
+        <seg>16,6  E issu iat arrespustu: “Centu mesuras de ollu”. </seg>
       </tuv>
     </tu>
     <tu>
