@@ -6518,8 +6518,8 @@ ma su coru suu est atesu de mei.
       <tuv lang="it">
         <seg>18,1&lt;s0/&gt;Disse loro una parabola sulla necessità di pregare sempre, senza stancarsi:</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T070854Z" creationid="giuan" creationdate="20261209T070854Z">
-        <seg>18,1  E ddis contàt fintzas una paràbula de comenti tocat a pregai sempri, e de no si scorai: </seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T070915Z" creationid="giuan" creationdate="20261209T070854Z">
+        <seg>18,1  E ddis contàt fintzas una paràbula de cumenti tocat a pregai sempri, e de no si scorai: </seg>
       </tuv>
     </tu>
     <tu>
@@ -6617,6 +6617,14 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>18,2&lt;s0/&gt;"C'era in una città un giudice, che non temeva Dio e non aveva riguardo per nessuno.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T071009Z" creationid="giuan" creationdate="20261209T071009Z">
+        <seg>18,2  «In una citadi ddoi iat unu giùdixi chi no timiat a Deus e no arrespetàt a is òminis.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>18,2&lt;s0/&gt;Allora Gesù chiamò a sé un bambino, lo pose in mezzo a loro e disse:</seg>
       </tuv>
       <tuv lang="sc" changeid="BRUNA" changedate="20260519T072708Z" creationid="BRUNA" creationdate="20260519T072708Z">
@@ -6690,6 +6698,22 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>18,3&lt;s0/&gt;In quella città c'era anche una vedova, che andava da lui e gli diceva: Fammi giustizia contro il&lt;s1/&gt;mio avversario.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T071039Z" creationid="giuan" creationdate="20261209T071039Z">
+        <seg>18,3  E in cussa citadi ddoi fiat una fiuda, chi andàt a ddu biri e ddi naràt: “Fai·mì giustitzia contras a s’aversàriu miu”.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>18,4&lt;s0/&gt;Per un certo tempo egli non volle; ma poi disse tra sé: Anche se non temo Dio e non ho rispetto&lt;s1/&gt;di nessuno,</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T071121Z" creationid="giuan" creationdate="20261209T071121Z">
+        <seg>18,4  Iat passau tempus chi issu no boliat; ma a pustis iat narau intre sei e sei: “Mancai deu no tima a Deus e no arrespeti a is òminis, </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>18,4&lt;s0/&gt;Perciò chiunque diventerà piccolo come questo bambino, sarà il più grande nel regno dei cieli.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260907T164459Z" creationid="BRUNA" creationdate="20260519T073202Z">
@@ -6708,11 +6732,27 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>18,5&lt;s0/&gt;poiché questa vedova è così molesta le farò giustizia, perché non venga continuamente a&lt;s1/&gt;importunarmi".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T071157Z" creationid="giuan" creationdate="20261209T071157Z">
+        <seg>18,5 sigomenti custa fiuda est infadendi·mì, dd’apu a fàiri giustìtzia po chi no sigat  benendi a mi pigai a conca”.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>18,6&lt;s0/&gt;Chi invece scandalizza anche uno solo di questi piccoli che credono in me, sarebbe meglio per luiche gli fosse appesa al collo una macina girata da asino, e fosse gettato negli abissi del mare.</seg>
       </tuv>
       <tuv lang="sc" changeid="BRUNA" changedate="20260519T073402Z" creationid="BRUNA" creationdate="20260519T073402Z">
         <seg>18,6 Chini intamis scandalizat (sceti) a unu de custus piticheddus chi creint in mei, est mellus po issu chi dd'apichint a tzugu una pedra de molenti, e chi nci ddu ghetint in mesu de mari.
 </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>18,6&lt;s0/&gt;E il Signore soggiunse: "Avete udito ciò che dice il giudice disonesto.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T071217Z" creationid="giuan" creationdate="20261209T071217Z">
+        <seg>18,6  E su Sennori iat narau: «Ascurtai su chi narat su giùdixi ingiustu.</seg>
       </tuv>
     </tu>
     <tu>
