@@ -5553,8 +5553,8 @@ ma su coru suu est atesu de mei.
       <tuv lang="it">
         <seg>16,2&lt;s0/&gt;Lo chiamò e gli disse: Che è questo che sento dire di te?</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T061619Z" creationid="giuan" creationdate="20261209T061619Z">
-        <seg>16,2 Dd’iat tzerriau e ddi iat narau: “Ita est su chi seu intendendi chi narant de tui?</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062530Z" creationid="giuan" creationdate="20261209T061619Z">
+        <seg>16,2 Dd’iat tzerriau e ddi iat narau: «Ita est su chi seu intendendi chi narant de tui.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5602,8 +5602,8 @@ ma su coru suu est atesu de mei.
       <tuv lang="it">
         <seg>16,5&lt;s0/&gt;Chiamò uno per uno i debitori del padrone e disse al primo:</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T061926Z" creationid="giuan" creationdate="20261209T061846Z">
-        <seg>16,5 E iat tzerriau a unu a unu is depidoris de su meri e ddi iat narau a su primu:»</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062342Z" creationid="giuan" creationdate="20261209T061846Z">
+        <seg>16,5 E iat tzerriau a unu a unu is depidoris de su meri e ddi iat narau a su primu:</seg>
       </tuv>
     </tu>
     <tu>
@@ -5628,8 +5628,8 @@ ma su coru suu est atesu de mei.
       <tuv lang="it">
         <seg>16,6&lt;s0/&gt;Tu quanto devi al mio padrone?</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T061931Z" creationid="giuan" creationdate="20261209T061931Z">
-        <seg>«Tui cantu ddi depis a su meri miu?</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062354Z" creationid="giuan" creationdate="20261209T061931Z">
+        <seg>«Tui cantu ddi depis a su meri miu?». </seg>
       </tuv>
     </tu>
     <tu>
@@ -5644,8 +5644,8 @@ ma su coru suu est atesu de mei.
       <tuv lang="it">
         <seg>16,7&lt;s0/&gt;Poi disse a un altro: Tu quanto devi?</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T062228Z" creationid="giuan" creationdate="20261209T062228Z">
-        <seg>16,7 A pustis iat narau a un’àteru: «E tui cantu ddi depis?». E dd’iat narau: “Piga s’arretzida tua e scrii otanta”.</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062258Z" creationid="giuan" creationdate="20261209T062228Z">
+        <seg>16,7 A pustis iat narau a un’àteru: «E tui cantu ddi depis?». .</seg>
       </tuv>
     </tu>
     <tu>
@@ -17898,10 +17898,18 @@ De sa buca de is pipius e de is creaduras t'as procurau una làudi?/alabantza?»
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>Gli disse: Prendi la tua&lt;s1/&gt;ricevuta e scrivi ottanta.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062328Z" creationid="giuan" creationdate="20261209T062328Z">
+        <seg>E dd’iat narau: «Piga s’arretzida tua e scrii otanta».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>Gli disse: Prendi la tua&lt;s1/&gt;ricevuta, siediti e scrivi subito cinquanta.</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T062009Z" creationid="giuan" creationdate="20261209T062009Z">
-        <seg>Dd’iat narau: “Piga s’arretzida tua, setzi·tì e scrii luegu cincuanta”.</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062504Z" creationid="giuan" creationdate="20261209T062009Z">
+        <seg>Ddi iat narau: «Piga s’arretzida tua, setzi·tì e scrii luegu cincuanta».</seg>
       </tuv>
     </tu>
     <tu>
@@ -19215,8 +19223,8 @@ e issu at a annuntziai sa giustìtzia a is natzionis.</seg>
       <tuv lang="it">
         <seg>Quello rispose: Cento barili d'olio.</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T062004Z" creationid="giuan" creationdate="20261209T062004Z">
-        <seg>16,6  E issu iat arrespustu: “Centu mesuras de ollu”. </seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062415Z" creationid="giuan" creationdate="20261209T062004Z">
+        <seg>16,6  E issu iat arrespustu: «Centu mesuras de ollu».</seg>
       </tuv>
     </tu>
     <tu>
@@ -19330,6 +19338,14 @@ e issu at a annuntziai sa giustìtzia a is natzionis.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20261027T141606Z" creationid="giuan" creationdate="20261027T141606Z">
         <seg>Iat arrespustu: «No ammeletzeis e no ndi leeis a fortza nudda a nemus, acuntentai·sì de is pagas bostas».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>Rispose: Cento misure di grano.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062247Z" creationid="giuan" creationdate="20261209T062247Z">
+        <seg>Issu iat arrespustu: «Centu mesuras de trigu». </seg>
       </tuv>
     </tu>
     <tu>
