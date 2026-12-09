@@ -5636,6 +5636,14 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>16,25&lt;s0/&gt;Ma Abramo rispose: Figlio, ricordati che hai ricevuto i tuoi beni durante la vita e Lazzaro&lt;s1/&gt;parimenti i suoi mali; ora invece lui è consolato e tu sei in mezzo ai tormenti.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063500Z" creationid="giuan" creationdate="20261209T063500Z">
+        <seg>16,25 Ma Abramu dd’iat arrespustu: «Fillu miu, arregorda·tì ca as arriciu is benis tuus in vida e Làzaro aici etotu is malis; ma immoi innoi, issu est consolau e tui ses trumentau.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>16,25&lt;s0/&gt;Perché chi vorrà salvare la propria vita, la perderà; ma chi perderà la propria vita per causa mia, la troverà.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260513T145825Z" creationid="giuan" creationdate="20260513T145825Z">
@@ -5645,11 +5653,27 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>16,26&lt;s0/&gt;Per di più, tra noi e voi è stabilito un grande abisso: coloro che di qui vogliono passare da voi&lt;s1/&gt;non possono, né di costì si può attraversare fino a noi.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063542Z" creationid="giuan" creationdate="20261209T063542Z">
+        <seg>16,26 In prus, intre nosu e bosàterus est stètiu postu unu gorropu mannu: aici si  is de innoi bolint passai a innui seis bosàterus no podint, e mancu de innia si potzat atruessai a innui seus nosu».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>16,26&lt;s0/&gt;Qual vantaggio infatti avrà l'uomo se guadagnerà il mondo intero, e poi perderà la propria anima?</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260513T145849Z" creationid="giuan" creationdate="20260513T145849Z">
         <seg>16,26 Cali profetu nd'at a tènniri s’omini a balangiai su mundu intreu, chi a pustis at a pèrdiri sa vida sua? 
 </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,27&lt;s0/&gt;E quegli replicò: Allora, padre, ti prego di mandarlo a casa di mio padre,</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063606Z" creationid="giuan" creationdate="20261209T063606Z">
+        <seg>16,27 E cussu iat arrespustu: «Ti pregu duncas, o Babbu, chi ddu mandis a domu de babbu miu,</seg>
       </tuv>
     </tu>
     <tu>
@@ -5671,6 +5695,22 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>16,28&lt;s0/&gt;perché ho cinque fratelli.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063612Z" creationid="giuan" creationdate="20261209T063612Z">
+        <seg>16,28 poita ca tengu cincu fradis.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,29&lt;s0/&gt;Ma Abramo rispose: Hanno Mosè e i Profeti; ascoltino loro.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063640Z" creationid="giuan" creationdate="20261209T063640Z">
+        <seg>16,29 Ma Abramu iat arrespustu: «Tenint a Mosè e a is Profetas; chi ascurtint a issus».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>16,2&lt;s0/&gt;Lo chiamò e gli disse: Che è questo che sento dire di te?</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20261209T062530Z" creationid="giuan" creationdate="20261209T061619Z">
@@ -5683,6 +5723,22 @@ ma su coru suu est atesu de mei.
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260513T145001Z" creationid="giuan" creationdate="20260513T145001Z">
         <seg>16,2 Ma issu iat arrespustu: «Candu est scurighendi, bosàterus narais: “Tempus bonu”, ca su celu est arrùbiu che fogu; </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,30&lt;s0/&gt;E lui: No, padre Abramo, ma se qualcuno dai morti andrà da loro, si ravvederanno.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063730Z" creationid="giuan" creationdate="20261209T063708Z">
+        <seg>16,30 E issu: «Nossi, babbu Abramu, ma si unu mortu at a andai a innui funt issus, gei s’ant a arrepentiri».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,31&lt;s0/&gt;Abramo rispose: Se non ascoltano Mosè e i Profeti, neanche se uno risuscitasse dai morti&lt;s1/&gt;sarebbero persuasi".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063715Z" creationid="giuan" creationdate="20261209T063715Z">
+        <seg>16,31 Abramu iat arrespustu: “Si no ascurtant a Mosè e a is Profetas, mancu si unu ndi iat a arresuscitai de mesu a is mortus s’iant a lassai cumbìnciri”.</seg>
       </tuv>
     </tu>
     <tu>
@@ -18488,6 +18544,14 @@ De sa buca de is pipius e de is creaduras t'as procurau una làudi?/alabantza?»
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20261121T075821Z" creationid="giuan" creationdate="20261027T171125Z">
         <seg>inderetura si ndi fiat pesada e si fiat posta a ddus serbiri.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>Li ammonisca, perché non vengano anch'essi in questo luogo di&lt;s1/&gt;tormento.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063623Z" creationid="giuan" creationdate="20261209T063623Z">
+        <seg>Chi ddus ammonestit, po chi no bengant issus puru a custu logu de trumentu».</seg>
       </tuv>
     </tu>
     <tu>
