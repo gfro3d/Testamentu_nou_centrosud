@@ -5464,6 +5464,14 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>16,16&lt;s0/&gt;La Legge e i Profeti fino a Giovanni; da allora in poi viene annunziato il regno di Dio e ognuno&lt;s1/&gt;si sforza per entrarvi.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063141Z" creationid="giuan" creationdate="20261209T063141Z">
+        <seg>16,16 Sa lei e is Profetas arribbant fintzas a Giuanni; de tandu est annuntziau su rennu de Deus e onniunu gherrat po ddoi intrai.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>16,16&lt;s0/&gt;Rispose Simon Pietro: "Tu sei il Cristo, il Figlio del Dio vivente".</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260513T150614Z" creationid="giuan" creationdate="20260513T145527Z">
@@ -5476,6 +5484,22 @@ ma su coru suu est atesu de mei.
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260513T145540Z" creationid="giuan" creationdate="20260513T145540Z">
         <seg>16,17 E Gesùs dd’iat narau: «Beneitu ses tui, Simoni fillu de Gionas, ca ni carri ni sànguni ti dd’ant scoviau, ma Babbu miu su chi est in is celus. </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,17&lt;s0/&gt;È più facile che abbiano fine il cielo e la terra, anziché cada un solo trattino della Legge.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063152Z" creationid="giuan" creationdate="20261209T063152Z">
+        <seg>16,17 Est prus fàtzili chi nci passint su celu e sa terra, chi no a ndi arrùiri unu tretixeddu sceti de sa Lei.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,18&lt;s0/&gt;Chiunque ripudia la propria moglie e ne sposa un'altra, commette adulterio; chi sposa una donna&lt;s1/&gt;ripudiata dal marito, commette adulterio.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063212Z" creationid="giuan" creationdate="20261209T063212Z">
+        <seg>16,18 Chini arrefudat a sa mulleri e si ndi cojat un’àtera, fait adultèriu; e su chi si cojat a una fèmina arrefudada de su maridu, fait adultèriu.  1</seg>
       </tuv>
     </tu>
     <tu>
@@ -5493,6 +5517,14 @@ ma su coru suu est atesu de mei.
       <tuv lang="sc" changeid="giuan" changedate="20260513T150425Z" creationid="giuan" creationdate="20260513T145633Z">
         <seg>16,19 A tui apu a donai is crais de su rennu de is celus, e totu su chi as a acapiai in sa terra at a èssiri acapiau in is celus, e totu su chi as a scapiai in sa terra at a èssiri scapu in is celus».
 </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,19&lt;s0/&gt;C'era un uomo ricco, che vestiva di porpora e di bisso e tutti i giorni banchettava lautamente.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063222Z" creationid="giuan" creationdate="20261209T063222Z">
+        <seg>16,19 Ddoi aiat un’òmini arricu chi si bistiat de pùrpura e de bissu, e ònnia dii si dda gosàt cun grandu scialu.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5530,10 +5562,26 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>16,20&lt;s0/&gt;Un mendicante, di nome Lazzaro, giaceva alla sua porta, coperto di piaghe,</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063259Z" creationid="giuan" creationdate="20261209T063259Z">
+        <seg>16,20 Ma unu mìndigu, Làzaru ddi narànt, fiat ghetau ananti de su portali suu, prenu de liagas,</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>16,21&lt;s0/&gt;Da allora Gesù cominciò a dire apertamente ai suoi discepoli che doveva andare a Gerusalemme e soffrire molto da parte degli anziani, dei sommi sacerdoti e degli scribi, e venire ucciso e risuscitare il terzo giorno.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20261121T081529Z" creationid="giuan" creationdate="20260513T145718Z">
         <seg>16,21 De insaras Gesùs iat cumentzau a narai a craru a is discìpulus suus ca depiat andai a Gerusalemi e patiri meda a càusa de is mannus, de is sacerdotus majoris e de is scribas, ca ddu depiant bociri e ca depiat arresuscitai a sa de tres diis.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,21&lt;s0/&gt;bramoso di sfamarsi di quello che cadeva dalla mensa del ricco.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063311Z" creationid="giuan" creationdate="20261209T063311Z">
+        <seg>16,21 e issu fiat disìgiu de si satzai de su chi nd’arruiat de sa mesa de s’arricu.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5547,10 +5595,26 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>16,22&lt;s0/&gt;Un giorno il povero morì e fu portato dagli angeli nel seno di Abramo.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063334Z" creationid="giuan" creationdate="20261209T063334Z">
+        <seg>16,22 E fiat acuntèssiu ca, su pòburu si fiat mortu e is àngiulus nci dd’iant portau me in su sinu de Abramu.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>16,23&lt;s0/&gt;Ma egli, voltandosi, disse a Pietro: "Lungi da me, satana!</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260513T145748Z" creationid="giuan" creationdate="20260513T145748Z">
         <seg>16,23 Ma issu, furriendi·si, iat narau a Pedru:«A illargu de mei, sàtana! </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,23&lt;s0/&gt;Stando nell'inferno tra i tormenti, levò gli occhi e vide di lontano Abramo e Lazzaro accanto a&lt;s1/&gt;lui.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063403Z" creationid="giuan" creationdate="20261209T063403Z">
+        <seg>16,23 Candu fiat is Ínferus in mesu de is trumentus, nd’iat artziau is ogus e iat bistu de atesu a Abramu e a Làzaru in su sinu suu.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5560,6 +5624,14 @@ ma su coru suu est atesu de mei.
       <tuv lang="sc" changeid="giuan" changedate="20260716T100413Z" creationid="giuan" creationdate="20260513T145810Z">
         <seg>16,24 E Gesùs iat narau a is discìpulus suus: «Si calincunu bolit bènniri in fatu miu chi denneghit a sei etotu, s’atuit sa gruxi sua e mi sigat. 
 </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,24&lt;s0/&gt;Allora gridando disse: Padre Abramo, abbi pietà di me e manda Lazzaro a intingere nell'acqua la&lt;s1/&gt;punta del dito e bagnarmi la lingua, perché questa fiamma mi tortura.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063436Z" creationid="giuan" creationdate="20261209T063436Z">
+        <seg>16,24 Insaras, aboxinendi, iat narau: «Babbu Abramu, teni piedadi de mei e manda a Làzaru a si sciùndiri sa punta de unu didu in s'àcua e a m’infriscai sa lìngua, ca seu trumentau in custa pampa de fogu»..</seg>
       </tuv>
     </tu>
     <tu>
@@ -18669,6 +18741,14 @@ De sa buca de is pipius e de is creaduras t'as procurau una làudi?/alabantza?»
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>Morì anche il ricco e fu&lt;s1/&gt;sepolto.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063340Z" creationid="giuan" creationdate="20261209T063340Z">
+        <seg>S’arricu puru si fiat mortu e dd’iant interrau.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>Nessuno è buono, se non Dio solo. &lt;t3/&gt;19&lt;t4/&gt; Tu conosci i comandamenti: &lt;t5/&gt;Non uccidere, non commettere adulterio, non rubare, non dire falsa testimonianza&lt;t6/&gt;, non frodare, &lt;t7/&gt;onora il padre e la madre&lt;t8/&gt;».</seg>
       </tuv>
       <tuv lang="sc" changeid="BRUNA" changedate="20251120T103619Z" creationid="giuan" creationdate="20251027T113226Z">
@@ -19045,6 +19125,14 @@ Osanna in su prus artu de is celus!».
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260108T155319Z" creationid="giuan" creationdate="20251209T142610Z">
         <seg> Apu a fèrriri su pastori e is brebeis s’ant a stramancai.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>Perfino i cani venivano a leccare&lt;s1/&gt;le sue piaghe.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063317Z" creationid="giuan" creationdate="20261209T063317Z">
+        <seg>E fintzas is canis andànt a ddi lìngiri is liagas.</seg>
       </tuv>
     </tu>
     <tu>
