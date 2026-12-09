@@ -4982,8 +4982,8 @@ apu a decrarai/narai cosas cuadas (fintzas) de candu est nàsciu su mundu.
       <tuv lang="it">
         <seg>15,22&lt;s0/&gt;Ma il padre disse ai servi: Presto, portate qui il vestito più bello e rivestitelo, mettetegli&lt;s1/&gt;l'anello al dito e i calzari ai piedi.</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261202T172328Z" creationid="giuan" creationdate="20261202T172328Z">
-        <seg>15,22 Ma su babbu iat narau a is tzeracus suus: “Lestus, betei a innoi su mellus bestiri e bestei·si·ddu, poneide·ddi s’aneddu in sa manu e is sàndulus in is peis;</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062637Z" creationid="giuan" creationdate="20261202T172328Z">
+        <seg>15,22 Ma su babbu iat narau a is tzeracus suus: «Lestrus, betei a innoi su mellus bestiri e bestei·si·ddu, poneide·ddi s’aneddu in sa manu e is sàndulus in is peis;</seg>
       </tuv>
     </tu>
     <tu>
@@ -5014,8 +5014,8 @@ apu a decrarai/narai cosas cuadas (fintzas) de candu est nàsciu su mundu.
       <tuv lang="it">
         <seg>15,24&lt;s0/&gt;perché questo mio figlio era morto ed è tornato in vita, era perduto ed è stato ritrovato.</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261202T172406Z" creationid="giuan" creationdate="20261202T172406Z">
-        <seg>15,24 ca custu fillu miu fiat mortu e est torrau a vida, fiat pèrdiu e dd’eus torrau a agatai”.</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062705Z" creationid="giuan" creationdate="20261202T172406Z">
+        <seg>15,24 ca custu fillu miu fiat mortu e est torrau a vida, fiat pèrdiu e dd’eus torrau a agatai».</seg>
       </tuv>
     </tu>
     <tu>
@@ -5062,8 +5062,8 @@ apu a decrarai/narai cosas cuadas (fintzas) de candu est nàsciu su mundu.
       <tuv lang="it">
         <seg>15,27&lt;s0/&gt;Il servo gli rispose: È tornato tuo fratello e il padre ha fatto ammazzare il vitello grasso,&lt;s1/&gt;perché lo ha riavuto sano e salvo.</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T061355Z" creationid="giuan" creationdate="20261209T061355Z">
-        <seg>15,27 Su tzeracheddu ddi iat arrespustu: “Est torrau fradi tuu, e babbu tuu at fatu bociri su vitellu ingrassau, poita ca dd’at cuberau sanu”.</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062616Z" creationid="giuan" creationdate="20261209T061355Z">
+        <seg>15,27 Su tzeracheddu ddi iat arrespustu: «Est torrau fradi tuu, e babbu tuu at fatu bociri su vitellu ingrassau, poita ca dd’at cuberau sanu».</seg>
       </tuv>
     </tu>
     <tu>
@@ -5654,6 +5654,22 @@ ma su coru suu est atesu de mei.
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260907T164459Z" creationid="giuan" creationdate="20260513T145309Z">
         <seg>16,8 comenti si ndi fiat sapiu Gesùs iat preguntau: «Òminis de pagu fidi, ita seis narendi ca seis chene pani? </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,8&lt;s0/&gt;Il padrone lodò quell'amministratore disonesto, perché aveva agito con scaltrezza.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062712Z" creationid="giuan" creationdate="20261209T062712Z">
+        <seg>16,8 Su meri iat bantau a s’amministradori disonestu, poita ca si fiat cumportau cun abistesa.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>16,9&lt;s0/&gt;Ebbene, io vi dico: Procuratevi amici con la iniqua ricchezza, perché, quand'essa verrà a&lt;s1/&gt;mancare, vi accolgano nelle dimore eterne.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062756Z" creationid="giuan" creationdate="20261209T062756Z">
+        <seg>16,9 E deu bosi naru: Procurai·sì amigus cun su mammona disonestu, po chi candu at a acabbai, bosi arriciant in is aposentus eternus.</seg>
       </tuv>
     </tu>
     <tu>
@@ -18076,6 +18092,14 @@ De sa buca de is pipius e de is creaduras t'as procurau una làudi?/alabantza?»
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>I figli di&lt;s1/&gt;questo mondo, infatti, verso i loro pari sono più scaltri dei figli della luce.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062721Z" creationid="giuan" creationdate="20261209T062721Z">
+        <seg>Difatis, is fillus de custu mundu funt prus abistus de is fillus de sa luxi, candu s'arrelatant cun is fedalis insoru.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>I pescatori erano scesi e lavavano le reti.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20261027T172342Z" creationid="giuan" creationdate="20261027T172342Z">
@@ -19288,8 +19312,8 @@ e issu at a annuntziai sa giustìtzia a is natzionis.</seg>
       <tuv lang="it">
         <seg>Rendi conto della tua amministrazione,&lt;s1/&gt;perché non puoi più essere amministratore.</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T061629Z" creationid="giuan" creationdate="20261209T061629Z">
-        <seg>Torra·mì is contus de s’amministratzioni tua, ca no ses prus a tretu de amministrai”.</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T062548Z" creationid="giuan" creationdate="20261209T061629Z">
+        <seg>Torra·mì is contus de s’amministratzioni tua, ca no ses prus a tretu de amministrai».</seg>
       </tuv>
     </tu>
     <tu>
