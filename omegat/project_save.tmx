@@ -5737,8 +5737,8 @@ ma su coru suu est atesu de mei.
       <tuv lang="it">
         <seg>16,31&lt;s0/&gt;Abramo rispose: Se non ascoltano Mosè e i Profeti, neanche se uno risuscitasse dai morti&lt;s1/&gt;sarebbero persuasi".</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T063715Z" creationid="giuan" creationdate="20261209T063715Z">
-        <seg>16,31 Abramu iat arrespustu: “Si no ascurtant a Mosè e a is Profetas, mancu si unu ndi iat a arresuscitai de mesu a is mortus s’iant a lassai cumbìnciri”.</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063758Z" creationid="giuan" creationdate="20261209T063715Z">
+        <seg>16,31 Abramu iat arrespustu: «Si no ascurtant a Mosè e a is Profetas, mancu si unu ndi iat a arresuscitai de mesu a is mortus s’iant a lassai cumbìnciri».</seg>
       </tuv>
     </tu>
     <tu>
@@ -5963,6 +5963,14 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>17,1&lt;s0/&gt;Disse ancora ai suoi discepoli: "È inevitabile che avvengano scandali, ma guai a colui per cui&lt;s1/&gt;avvengono.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063814Z" creationid="giuan" creationdate="20261209T063814Z">
+        <seg>17,1 Tandu ddis iat narau a is discìpulus suus: «No podit èssiri chi no arribbint is scandàlus, ma arguai a su chi ndi ddus fait arribai.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>17,1&lt;s0/&gt;Sei giorni dopo, Gesù prese con sé Pietro, Giacomo e Giovanni suo fratello e li condusse in disparte, su un alto monte.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260518T170809Z" creationid="giuan" creationdate="20260518T170809Z">
@@ -6043,10 +6051,34 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>17,2&lt;s0/&gt;È meglio per lui che gli sia messa al collo una pietra da mulino e venga gettato nel mare,&lt;s1/&gt;piuttosto che scandalizzare uno di questi piccoli.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063904Z" creationid="giuan" creationdate="20261209T063904Z">
+        <seg>17,2 Est mellus po issu chi ddi acapint a su tzugu una pedra de mola, e chi nci ddu ghetint a mari. Chi no a scandulai a unu de custu piticheddus.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>17,3&lt;s0/&gt;Ed ecco apparvero loro Mosè ed Elia, che conversavano con lui.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260518T170842Z" creationid="giuan" creationdate="20260518T170842Z">
         <seg>17,3 E totuinduna ddis aparèssint Mosès e Elias, chistionendi cun Gesùs.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,3&lt;s0/&gt;State attenti a voi stessi!</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063930Z" creationid="giuan" creationdate="20261209T063930Z">
+        <seg>17,3 Teneide·ndi incuru de bosàterus etotu!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,4&lt;s0/&gt;E se pecca sette volte al giorno contro di te e sette volte ti dice: Mi pento, tu gli&lt;s1/&gt;perdonerai".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T064013Z" creationid="giuan" creationdate="20261209T064013Z">
+        <seg>17,4 E si fait pecau seti bortas a sa dii contras a tui e seti bortas torrat e ti narat: “Mi ndi pentu”, tui dd’as a perdonai».</seg>
       </tuv>
     </tu>
     <tu>
@@ -19651,6 +19683,14 @@ e issu at a annuntziai sa giustìtzia a is natzionis.</seg>
       </tuv>
       <tuv lang="sc" changeid="BRUNA" changedate="20260706T063120Z" creationid="BRUNA" creationdate="20260706T063120Z">
         <seg>27,40 «Tui ca anca ndi scùscias su tèmpiu e ndi ddu torras a pesai in tres diis, sarva a tui etotu! Si tui ses Fillu de Deus, cala·ndi de sa gruxi!».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>Se un tuo fratello pecca, rimproveralo; ma se si pente, perdonagli.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T063951Z" creationid="giuan" creationdate="20261209T063951Z">
+        <seg>Si fradi tuu fait pecau, certa·ddu; e chi si ndi pentit, perdona·ddu.</seg>
       </tuv>
     </tu>
     <tu>
