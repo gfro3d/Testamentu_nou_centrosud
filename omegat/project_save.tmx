@@ -5898,10 +5898,26 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>17,11&lt;s0/&gt;Durante il viaggio verso Gerusalemme, Gesù attraversò la Samaria e la Galilea.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065843Z" creationid="giuan" creationdate="20261209T065843Z">
+        <seg>c17,11 E fiat acuntèssiu ca: andendi faci a Gerusalemmi, Gesùs fiat passendi intre sa Samaria e sa Galilea.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>17,11&lt;s0/&gt;Ed egli rispose: "Sì, verrà Elia e ristabilirà ogni cosa.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260518T171110Z" creationid="giuan" creationdate="20260518T171110Z">
         <seg>17,11 E issu iat arrespustu: «Eja, at a bènniri Elias e at torrai a asseliai ònnia cosa.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,12&lt;s0/&gt;Entrando in un villaggio, gli vennero incontro dieci lebbrosi i quali, fermatisi a distanza,</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065852Z" creationid="giuan" creationdate="20261209T065852Z">
+        <seg>17,12 In s'interis chi intràt in una bidda, dd’iant atobiau dexi òminis lebrosus chi si fiant firmaus atesu,</seg>
       </tuv>
     </tu>
     <tu>
@@ -5922,10 +5938,34 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>17,13&lt;s0/&gt;alzarono la voce, dicendo: "Gesù maestro, abbi pietà di noi!".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065858Z" creationid="giuan" creationdate="20261209T065858Z">
+        <seg>17,13 e issus iant artziau sa boxi, narendi: «Gesùs, su Maistu, teni piedadi de nosu!»</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,14&lt;s0/&gt;Appena li vide, Gesù disse: "Andate a presentarvi ai sacerdoti".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065906Z" creationid="giuan" creationdate="20261209T065906Z">
+        <seg>17,14 E biendide·ddus, Gesùs iat narau: «Baxei e presentai·sì a is sacerdotus».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>17,14&lt;s0/&gt;Appena ritornati presso la folla, si avvicinò a Gesù un uomo</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260907T164459Z" creationid="giuan" creationdate="20260518T171234Z">
         <seg>17,14 E comenti fiant torraus a innui fiat sa genti, un’òmini si  fiat acostiau a Gesùs, </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,15&lt;s0/&gt;Uno di loro, vedendosi guarito, tornò indietro lodando Dio a gran voce;</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065926Z" creationid="giuan" creationdate="20261209T065926Z">
+        <seg>17,15 E unu de issus, biendi ca fiat sanau, fiat torrau agoa gloriendi a Deus a boxi manna;</seg>
       </tuv>
     </tu>
     <tu>
@@ -5935,6 +5975,14 @@ ma su coru suu est atesu de mei.
       <tuv lang="sc" changeid="giuan" changedate="20260518T171336Z" creationid="giuan" creationdate="20260518T171336Z">
         <seg> 17,15 si fiat ingenugau ananti suu e dd’iat narau: «Sennori, teni·ndi làstima de fillu miu 
 </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,16&lt;s0/&gt;e si gettò ai piedi di Gesù per ringraziarlo.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065932Z" creationid="giuan" creationdate="20261209T065932Z">
+        <seg>17,16 e nci fiat arrutu faci a terra a peis de Gesùs torrendide·ddi gràtzias.</seg>
       </tuv>
     </tu>
     <tu>
@@ -5955,10 +6003,34 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>17,17&lt;s0/&gt;Ma Gesù osservò: "Non sono stati guariti tutti e dieci?</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065943Z" creationid="giuan" creationdate="20261209T065943Z">
+        <seg>17,17 Ma Gesùs iat narau: «No fiant dexi is purificaus?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>17,18&lt;s0/&gt;E Gesù gli parlò severamente, e il demonio uscì da lui e da quel momento il ragazzo fu guarito.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260518T171728Z" creationid="giuan" creationdate="20260518T171728Z">
         <seg>17,18 Gesùs dd’iat certau e su dimòniu ndi fiat èssiu de issu e de insaras su piciocheddu fiat sanau.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,18&lt;s0/&gt;Non si è trovato chi tornasse a render gloria a Dio, all'infuori di questo straniero?".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T070017Z" creationid="giuan" creationdate="20261209T070017Z">
+        <seg>Lc17,18 No s'at agatau nemus po torrai glòria a Deus, francu custu furisteri?».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,19&lt;s0/&gt;"Alzati e va'; la tua fede ti ha salvato!".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T070113Z" creationid="giuan" creationdate="20261209T070113Z">
+        <seg>17,19 «Pesa·ti·ndi e bai; sa fidi tua t’at sarvau!».</seg>
       </tuv>
     </tu>
     <tu>
@@ -17105,11 +17177,27 @@ issu t'at a aprontai su caminu.</seg>
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>E gli altri nove dove sono?</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065948Z" creationid="giuan" creationdate="20261209T065948Z">
+        <seg>E is àterus noi innui funt?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>E gli spiriti immondi uscirono ed entrarono nei porci e il branco si precipitò dal burrone nel mare; erano circa duemila e affogarono uno dopo l'altro nel mare. &lt;t5/&gt;14&lt;t6/&gt; I mandriani allora fuggirono, portarono la notizia in città e nella campagna e la gente si mosse a vedere che cosa fosse accaduto.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260828T073829Z" creationid="BRUNA" creationdate="20251001T153201Z">
         <seg>13 E is spìridus malus ndi fiant bessius e nci fiant intraus a is procus, e su tallu, iant a èssiri unus duamilla, nci fiat spentumau a mari e si fiat allupau.  14 Is procaxus insaras si fiant fuius e iant contau sa nova in citadi e in su sartu; e sa genti andàt a biri su chi ddoi fiat acontèssiu.
 </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>E gli&lt;s1/&gt;disse:</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T070036Z" creationid="giuan" creationdate="20261209T070036Z">
+        <seg>E issu ddi iat narau</seg>
       </tuv>
     </tu>
     <tu>
@@ -17259,6 +17347,14 @@ issu t'at a aprontai su caminu.</seg>
       </tuv>
       <tuv lang="sc" changeid="BRUNA" changedate="20251205T104432Z" creationid="giuan" creationdate="20251104T112859Z">
         <seg>E candu Gesus fiat caminendi in su tèmpiu, si fiant acostiaus a issu is sacerdotus majoris, is scribas e is mannus e dd’iant narau: 28 «Cun cali autoridadi fais totu custu? </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>E mentre essi andavano, furono&lt;s1/&gt;sanati.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065917Z" creationid="giuan" creationdate="20261209T065917Z">
+        <seg>E fiat acuntèssiu ca, in s’interis chi issus andànt, fiant purificaus.</seg>
       </tuv>
     </tu>
     <tu>
@@ -17945,6 +18041,14 @@ issu t'at a aprontai su caminu.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20261027T105101Z" creationid="giuan" creationdate="20261027T105101Z">
         <seg>Fiat manna meda de edadi, e iat bìviu cun su pobiddu seti annus a pustischi si fiat cojada,</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>Era un Samaritano.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065936Z" creationid="giuan" creationdate="20261209T065936Z">
+        <seg>Fiat unu Samaritanu.</seg>
       </tuv>
     </tu>
     <tu>
