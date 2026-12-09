@@ -6964,8 +6964,8 @@ ma su coru suu est atesu de mei.
       <tuv lang="it">
         <seg>18,43&lt;s0/&gt;Subito ci vide di nuovo e cominciò a seguirlo lodando Dio.</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261209T073921Z" creationid="giuan" creationdate="20261209T073921Z">
-        <seg> E in deretura iat torrau a biri e ddu sighiat gloriendi a Deus. E totu su pòpulu, biendi cussu, iat laudau  a Deus. </seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T073930Z" creationid="giuan" creationdate="20261209T073921Z">
+        <seg> E in deretura iat torrau a biri e ddu sighiat gloriendi a Deus.  </seg>
       </tuv>
     </tu>
     <tu>
@@ -18030,6 +18030,14 @@ issu t'at a aprontai su caminu.</seg>
       <tuv lang="sc" changeid="giuan" changedate="20260501T142640Z" creationid="BRUNA" creationdate="20260424T092419Z">
         <seg>E furriau dd’agatat sbùida, mundada e assetiada.
 </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>E tutto il popolo, alla vista di ciò,&lt;s1/&gt;diede lode a Dio.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T095951Z" creationid="giuan" creationdate="20261209T095951Z">
+        <seg>E totu su pòpulu, biendi cussu, iat laudau  a Deus.</seg>
       </tuv>
     </tu>
     <tu>
