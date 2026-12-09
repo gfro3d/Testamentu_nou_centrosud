@@ -5890,6 +5890,14 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>17,10&lt;s0/&gt;Così anche voi, quando avrete fatto tutto quello che vi è stato ordinato, dite: Siamo servi&lt;s1/&gt;inutili.</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065830Z" creationid="giuan" creationdate="20261209T065830Z">
+        <seg>17,10 Aici bosàterus puru, candu eis àiri fatu totu su chi bosi ant cumandau, narai: “Seus tzeracus chene mèritu.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>17,11&lt;s0/&gt;Ed egli rispose: "Sì, verrà Elia e ristabilirà ogni cosa.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260518T171110Z" creationid="giuan" creationdate="20260518T171110Z">
@@ -6124,10 +6132,26 @@ ma su coru suu est atesu de mei.
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>17,7&lt;s0/&gt;Chi di voi, se ha un servo ad arare o a pascolare il gregge, gli dirà quando rientra dal campo:&lt;s1/&gt;Vieni subito e mettiti a tavola?</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065804Z" creationid="giuan" creationdate="20261209T065804Z">
+        <seg>17,7 Chini de bosàterus tenendi unu tzeracu arendi o pascendi dd’ati a narai candu torrat de su sartu: “Beni in deretura e setzi in sa mesa?”</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>17,7&lt;s0/&gt;Ma Gesù si avvicinò e, toccatili, disse: "Alzatevi e non temete".</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260518T171014Z" creationid="giuan" creationdate="20260518T171014Z">
         <seg>17,7 Ma Gesùs si ddis fiat acostiau e tochendide·ddus iat narau: «Pesai·si·ndi e no timais».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,8&lt;s0/&gt;Non gli dirà piuttosto: Preparami da mangiare, rimboccati la veste e servimi, finché io abbia&lt;s1/&gt;mangiato e bevuto, e dopo mangerai e berrai anche tu?</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065816Z" creationid="giuan" creationdate="20261209T065816Z">
+        <seg>17,8 O prus a prestu dd'at a narai: “Apronta·mì ita papai, cingi·tì sa tùnica e serbi·mì fintzas a candu apu a àiri papau e bufau, e a pustis as a papai e a bufai tui puru?”</seg>
       </tuv>
     </tu>
     <tu>
@@ -6144,6 +6168,14 @@ ma su coru suu est atesu de mei.
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260518T171044Z" creationid="giuan" creationdate="20260518T171044Z">
         <seg>17,9 In s’interis chi ndi calànt de su monti, Gesùs ddis iat cumandau: «No ndi fueddeis cun nisciunus de custa bisioni fintzas a candu su Fillu de s’òmini no siat arresuscitau de is mortus».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>17,9&lt;s0/&gt;Si riterrà obbligato verso il suo servo, perché ha eseguito gli ordini ricevuti?</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065822Z" creationid="giuan" creationdate="20261209T065822Z">
+        <seg>17,9 Ellu ita s’at a intèndiri in obrigatzioni cun su tzeracu suu, po àiri fatu su chi ddi iat cumandau?</seg>
       </tuv>
     </tu>
     <tu>
@@ -16179,6 +16211,14 @@ issu t'at a aprontai su caminu.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20261110T143526Z" creationid="giuan" creationdate="20261110T143526Z">
         <seg>A chini meda dd’ant donau, meda dd’at a èssiri pediu; a chini dd'ant afidau meda, meda de prus dd’ant a pediri.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
+        <seg>Abbiamo fatto quanto dovevamo fare".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261209T065834Z" creationid="giuan" creationdate="20261209T065834Z">
+        <seg>Eus fatu su chi depiaus fàiri”.</seg>
       </tuv>
     </tu>
     <tu>
