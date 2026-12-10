@@ -8770,5 +8770,977 @@
         <seg>Lc22,52 E Gesùs iat narau a is chi fiant lòmpius contras a issu, sacerdotus majoris, capus de is guàrdias de su tèmpiu e mannus: «Nci seis bessius a spadas e a matzucus, cumenti contras a unu furoni?</seg>
       </tuv>
     </tu>
+    <tu tuid="Lc23_1">
+      <prop type="x-reference">Lc23,1</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,1 Tutta l'assemblea si alzò, lo condussero da Pilato</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,1 Totu s’assemblea insoru si ndi fiat pesada e nci dd’iant portau a Pilatu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_2">
+      <prop type="x-reference">Lc23,2</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,2 e cominciarono ad accusarlo: "Abbiamo trovato costui che sobillava il nostro popolo, impediva di dare tributi a Cesare e affermava di essere il Cristo re".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,2 E iant cumentzau a dd’incurpai, narendi: «Eus agatau a custu scaminendi sa natzioni nosta, impedendi de donai tribbutus a Cèsari e narendi de èssiri issu su Cristu, unu rei».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_3">
+      <prop type="x-reference">Lc23,3</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,3 Pilato lo interrogò: "Sei tu il re dei Giudei?". Ed egli rispose: "Tu lo dici".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,3 E Pilatu ddu iat interrogau: «Tui ses su rei de is Giudeus?». E issu, ddi iat arrespustu: «Tui ddu naras».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_4">
+      <prop type="x-reference">Lc23,4</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,4 Pilato disse ai sommi sacerdoti e alla folla: "Non trovo nessuna colpa in quest'uomo".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,4 Pilatu iat narau a is sacerdotus majoris e a sa genti: «No agatu peruna curpa in cust’òmini».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_5">
+      <prop type="x-reference">Lc23,5</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,5 Ma essi insistevano: "Costui solleva il popolo, insegnando per tutta la Giudea, dopo aver cominciato dalla Galilea fino a qui".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,5 Ma issus sightànt narendi: «Custu intzillat su pòpulu, donendi imparu peri totu sa Giudea, cumentzendi de sa Galilea fintzas a innoi».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_6">
+      <prop type="x-reference">Lc23,6</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,6 Udito ciò, Pilato domandò se era Galileo</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,6 Pilatu, intèndiu aici, iat preguntau si s’òmini fiat Galileu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_7">
+      <prop type="x-reference">Lc23,7</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,7 e, saputo che apparteneva alla giurisdizione di Erode, lo mandò da Erode che in quei giorni si trovava anch'egli a Gerusalemme.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,7 E, scìpiu ca fiat de sa giurisditzioni de Erodi, nci dd’iat mandau a Erodi, chi in cussas diis fiat issu puru in Gerusalemmi.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_8">
+      <prop type="x-reference">Lc23,8</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,8 Vedendo Gesù, Erode si rallegrò molto, perché da molto tempo desiderava vederlo per averne sentito parlare e sperava di vedere qualche miracolo fatto da lui.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,8 Tandu Erodi, biendi a Gesùs, si ndi fiat alligrau meda. Ca fiat de meda disigendi de ddu biri, poita ca nd’iat intèndiu narai, e speràt de biri calincunu sinnu fatu de issu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_9">
+      <prop type="x-reference">Lc23,9</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,9 Lo interrogò con molte domande, ma Gesù non gli rispose nulla.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,9 E ddu interrogàt cun preguntas meda, ma /Gesùs no ddi iat arrespustu nudda.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_10">
+      <prop type="x-reference">Lc23,10</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,10 C'erano là anche i sommi sacerdoti e gli scribi, e lo accusavano con insistenza.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,10 E is sacerdotus majoris e is scribas fiant strantaxus, incurpendide·ddu cun fortza.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_11">
+      <prop type="x-reference">Lc23,11</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,11 Allora Erode, con i suoi soldati, lo insultò e lo schernì, poi lo rivestì di una splendida veste e lo rimandò a Pilato.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,11 Erodi, cun is sordaus suus, dd’iat dispretziau e si ndi fiat befau, ebestendide·ddu cun unu bestiri luxenti, nci dd’iat torrau a mandai a Pilatu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_12">
+      <prop type="x-reference">Lc23,12</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,12 In quel giorno Erode e Pilato diventarono amici; prima infatti c'era stata inimicizia tra loro.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,12 Erodi e Pilatu si funt fatus amigus sa dii etotu, s’unu cun s’àteru; difatis innantis fiant in disamistadi intre issus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_13">
+      <prop type="x-reference">Lc23,13</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,13 Pilato, riuniti i sommi sacerdoti, le autorità e il popolo,</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,13 Pilatu, cunvocaus is sacerdotus majoris, is autoridadis e su pòpulu,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_14">
+      <prop type="x-reference">Lc23,14</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,14 disse: "Mi avete portato quest'uomo come sobillatore del popolo; ecco, l'ho esaminato davanti a voi, ma non ho trovato in lui nessuna colpa di quelle di cui lo accusate;</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,14 ddis iat narau: «Mi nd’eis betiu a cust’òmini cumenti a unu chi scaminat su pòpulu; e ecu, deu dd’apu esaminau ananti de bosàterus e no apu agatau in cust’òmini peruna curpa po is cosas chi dd’ acusais;</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_15">
+      <prop type="x-reference">Lc23,15</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,15 e neanche Erode, infatti ce l'ha rimandato. Ecco, egli non ha fatto nulla che meriti la morte.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,15 ma mancu Erodi, difatis dd’at torrau a mandai a nosu. E labai, cust’òmini no at fatu nudda chi minèsciat sa morti.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_16">
+      <prop type="x-reference">Lc23,16</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,16 Perciò, dopo averlo severamente castigato, lo rilascerò".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,16 Duncas, a pustis de ddu castigai, dd’apu a lassai andai.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_18">
+      <prop type="x-reference">Lc23,18</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,18 Ma essi si misero a gridare tutti insieme: "A morte costui! Dacci libero Barabba!".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,18 Ma issus iant aboxinau totus impari, narendi: «Pigandi a issu! Libbera·sì a Barabba!».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_19">
+      <prop type="x-reference">Lc23,19</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,19 Questi era stato messo in carcere per una sommossa scoppiata in città e per omicidio.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,19 A custu dd’iant postu in presoni po un’arrebbellia acuntèssia in citadi e po àiri bociu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_20">
+      <prop type="x-reference">Lc23,20</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,20 Pilato parlò loro di nuovo, volendo rilasciare Gesù.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,20 Pilatu ddis iat fueddau tirra, bolendi lassai andai a Gesùs.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_21">
+      <prop type="x-reference">Lc23,21</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,21 Ma essi urlavano: "Crocifiggilo, crocifiggilo!".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,21 Ma issus aboxinànt narendi: «Incrava, incrava·ddu!».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_22">
+      <prop type="x-reference">Lc23,22</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,22 Ed egli, per la terza volta, disse loro: "Ma che male ha fatto costui? Non ho trovato nulla in lui che meriti la morte. Lo castigherò severamente e poi lo rilascerò".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,22 E issu, po sa de tres bortas, ddis iat narau: «Ma ita mali at fatu cust'òmini? No apu agatau nudda in issu chi minèsciat sa morti. Dd’apu a castigai e a pustis dd’apu a lassai andai».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_23">
+      <prop type="x-reference">Lc23,23</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,23 Essi però insistevano a gran voce, chiedendo che venisse crocifisso; e le loro grida crescevano.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,23 Ma issus apretànt a boxis mannas, pedendi chi fessit posti in gruxi; e is boxis insoru binciant in fortza.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_24">
+      <prop type="x-reference">Lc23,24</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,24 Pilato allora decise che la loro richiesta fosse eseguita.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,24 Pilatu insaras iat detzìdiu de fàiri su chi pediant.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_25">
+      <prop type="x-reference">Lc23,25</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,25 Rilasciò colui che era stato messo in carcere per sommossa e omicidio e che essi richiedevano, e abbandonò Gesù alla loro volontà.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,25 E iat lassau andai a cuddu chi iant postu in presoni po un'arrebbellia e po àiri bociu, su chi issus pediant, e a Gesùs dd'iat intregau a sa voluntadi insoru.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_26">
+      <prop type="x-reference">Lc23,26</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,26 Mentre lo conducevano via, presero un certo Simone di Cirène che veniva dalla campagna e gli misero addosso la croce da portare dietro a Gesù.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,26 In s’interis chi nci ddu portànt, iant aggafau a tali Simoni de Cirene, chi fiat benendi de su sartu, e ddi iant atuau sa gruxi po dda portai avatu de Gesùs.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_27">
+      <prop type="x-reference">Lc23,27</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,27 Lo seguiva una gran folla di popolo e di donne che si battevano il petto e facevano lamenti su di lui.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,27 Ddu sighiat una truma manna de su pòpulu e de fèminas chi si scudiant is peturras e ddu atitànt.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_28">
+      <prop type="x-reference">Lc23,28</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,28 Ma Gesù, voltandosi verso le donne, disse: "Figlie di Gerusalemme, non piangete su di me, ma piangete su voi stesse e sui vostri figli.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,28 Ma Gesùs, furriendi·si faci a issas, iat narau: «Fillas de Gerusalemmi, no prangiais asuba de mei, ma asuba de bosàteras etotu prangei e asuba de is fillus bostus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_29">
+      <prop type="x-reference">Lc23,29</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,29 Ecco, verranno giorni nei quali si dirà: Beate le sterili e i grembi che non hanno generato e le mammelle che non hanno allattato.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,29 Ca ecu, benint diis candu ant a narai: “Biadas is lunàdigas e is bentris chi no ant ingenerau e is petus chi no ant allatau”.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_30">
+      <prop type="x-reference">Lc23,30</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,30 Allora cominceranno a dire ai monti: Cadete su di noi! e ai colli: Copriteci!</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,30 Insaras ant a cumentzai a narai a is montis: “Arrueide·ndi asuba de nosu!” E a is cùcurus: “Carraxai·sì!”</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_31">
+      <prop type="x-reference">Lc23,31</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,31 Perché se trattano così il legno verde, che avverrà del legno secco?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,31 Ca si a sa linna birdi ddi faint custas cosas, a sa sica ita dd'at a acuntèssiri?».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_32">
+      <prop type="x-reference">Lc23,32</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,32 Venivano condotti insieme con lui anche due malfattori per essere giustiziati.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,32 E nci portànt cun issu fintzas a àterus duus, malefatoris, po ddus bociri.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_33">
+      <prop type="x-reference">Lc23,33</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,33 Quando giunsero al luogo detto Cranio, là crocifissero lui e i due malfattori, uno a destra e l'altro a sinistra.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,33 E candu fiant lòmpius a su logu chi narànt “Conca de mortu”, innia dd'iant incravaus, a issu e a is malefatoris, unu a manu dereta e s’àteru a manu manca.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_34">
+      <prop type="x-reference">Lc23,34</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,34 Gesù diceva: "Padre, perdonali, perché non sanno quello che fanno". Dopo essersi poi divise le sue vesti, le tirarono a sorte.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,34 E Gesùs naràt: «Babbu, perdona·ddus, ca no sciint su chi faint». E s’iant pratziu is bestiris suus gioghendi·si·ddus a sorti.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_35">
+      <prop type="x-reference">Lc23,35</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,35 Il popolo stava a vedere, i capi invece lo schernivano dicendo: "Ha salvato gli altri, salvi se stesso, se è il Cristo di Dio, il suo eletto".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,35 E su pòpulu abarràt castiendi. E is capus puru si ndi befànt de issu narendi: «A àterus ddus at sarvaus, chi sarvit a issu etotu, si custu est su Cristu de Deus, s’eletu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_36">
+      <prop type="x-reference">Lc23,36</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,36 Anche i soldati lo schernivano, e gli si accostavano per porgergli dell'aceto, e dicevano:</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,36 Is sordaus puru si ndi fiant befaus de issu, acostendi·sì e apòrrendide·ddi axedu,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_37">
+      <prop type="x-reference">Lc23,37</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,37 "Se tu sei il re dei Giudei, salva te stesso".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,37 e narendi: «Si tui ses su rei de is Giudeus, sarva·tì a tui etotu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_38">
+      <prop type="x-reference">Lc23,38</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,38 C'era anche una scritta, sopra il suo capo: Questi è il re dei Giudei.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,38 Ddoi fiat fintzas unu scritu asuba de issu: “Custu est su rei de is Giudeus”.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_39">
+      <prop type="x-reference">Lc23,39</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,39 Uno dei malfattori appesi alla croce lo insultava: "Non sei tu il Cristo? Salva te stesso e anche noi!".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,39 Unu de is malefatoris chi fiant apicaus in sa gruxi ddu ingiuriàt narendi: «No ses tui su Cristu? Sarva a tui etotu e a nosu puru!».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_40">
+      <prop type="x-reference">Lc23,40</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,40 Ma l'altro lo rimproverava: "Neanche tu hai timore di Dio, benché condannato alla stessa pena?</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,40 Ma s’àteru, arrespundendi·dddi, ddu certàt narendi: «Mancu tui ddu timis a Deus, giai ca ses in sa matessi cundenna?</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_41">
+      <prop type="x-reference">Lc23,41</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,41 Noi giustamente, perché riceviamo il giusto per le nostre azioni, egli invece non ha fatto nulla di male".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,41 E nosu, cumenti est giustu, difatis seus arricendi su chi si minesceus po su chi eus fatu, ma custu no at fatu nudda de malu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_42">
+      <prop type="x-reference">Lc23,42</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,42 E aggiunse: "Gesù, ricordati di me quando entrerai nel tuo regno".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,42 E naràt: «Gesùs, arregorda·tì de mei candu as a bènniri in su rennu tuu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_43">
+      <prop type="x-reference">Lc23,43</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,43 Gli rispose: "In verità ti dico, oggi sarai con me nel paradiso".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,43 E dd’iat narau: «In beridadi ti naru: oi as a èssiri cun megus in su paradisu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_44">
+      <prop type="x-reference">Lc23,44</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,44 Era verso mezzogiorno, quando il sole si eclissò e si fece buio su tutta la terra fino alle tre del pomeriggio.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,44 E fiat giai faci a mesudì e si fiat scurigau in totu sa terra fintzas a is tres de merì,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_45">
+      <prop type="x-reference">Lc23,45</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,45 Il velo del tempio si squarciò nel mezzo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,45 ca su soli iat lassau de lùxiri. E su velu de su tèmpiu si fiat sperrau in mesu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_46">
+      <prop type="x-reference">Lc23,46</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,46 Gesù, gridando a gran voce, disse: "Padre, nelle tue mani consegno il mio spirito". Detto questo spirò.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,46 E Gesùs, aboxinendi a forti, iat narau: «Babbu, in is manus tuas intregu su spìridu mi». E narau custu, fiat spirau.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_47">
+      <prop type="x-reference">Lc23,47</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,47 Visto ciò che era accaduto, il centurione glorificava Dio: "Veramente quest'uomo era giusto".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,47 Biendi su chi fiat acuntèssiu, su centurioni gloriàt a Deus narendi: «De a berus cust’òmini fiat giustu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_48">
+      <prop type="x-reference">Lc23,48</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,48 Anche tutte le folle che erano accorse a questo spettacolo, ripensando a quanto era accaduto, se ne tornavano percuotendosi il petto.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,48 E totu is trumas acudias po custu spetàculu, biendi su chi fiat acuntèssiu, si ndi torrànt scudendi·sì su petus. .</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_49">
+      <prop type="x-reference">Lc23,49</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,49 Tutti i suoi conoscenti assistevano da lontano e così le donne che lo avevano seguito fin dalla Galilea, osservando questi avvenimenti.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,49 Totu is chi ddu connosciant suus e is fèminas chi dd’iant postu in fatu de Galilea abarrànt atesu; e issas fiat castiendi custas cosas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_50">
+      <prop type="x-reference">Lc23,50</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,50 C'era un uomo di nome Giuseppe, membro del sinedrio, persona buona e giusta.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,50 E ecu ddoi fiat un’òmini, chi ddi narànt Giusepi, fiat cunsilleri de su sinèdriu e òmini bonu e giustu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_51">
+      <prop type="x-reference">Lc23,51</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,51 Non aveva aderito alla decisione e all'operato degli altri. Egli era di Arimatèa, una città dei Giudei, e aspettava il regno di Dio.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,51 Custu no iat adduiu a su progetu e a su chi iant fatu issus. Fiat de Arimatea, una citadi de is giudeus, e fiat abetendi su rennu de Deus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_52">
+      <prop type="x-reference">Lc23,52</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,52 Si presentò a Pilato e chiese il corpo di Gesù.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,52 Custu si fiat andau anca fiat Pilatu e ddi iat pediu su corpus de Gesùs.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_53">
+      <prop type="x-reference">Lc23,53</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,53 Lo calò dalla croce, lo avvolse in un lenzuolo e lo depose in una tomba scavata nella roccia, nella quale nessuno era stato ancora deposto.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,53 E ndi dd’iat calau de sa gruxi, dd’iat imboddiau in unu lentzoru de linu e dd’iat postu in unu sepulcru stuvau in s’arroca, innui no ddoi iant postu ancora a nemus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_54">
+      <prop type="x-reference">Lc23,54</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,54 Era il giorno della parascève e già splendevano le luci del sabato.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,54 Fiat sa dii de sa Parasceve e su sàbudu fiat cumentzendi.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_55">
+      <prop type="x-reference">Lc23,55</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,55 Le donne che erano venute con Gesù dalla Galilea seguivano Giuseppe; esse osservarono la tomba e come era stato deposto il corpo di Gesù,</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,55 Is fèminas chi fiant bènnias cun Gesùs de Galilea, iant postu infatu a Giusepi, iant bistu su sepulcru e cumenti fiat postu su corpus de Gesùs.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc23_56">
+      <prop type="x-reference">Lc23,56</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc23,56 poi tornarono indietro e prepararono aromi e oli profumati. Il giorno di sabato osservarono il riposo secondo il comandamento.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc23,56 Tandu si ndi fiant torradas e iant aprontau aromatus e ollus profumaus. E su sàbudu si fiant pasiadas, segundu su cumandamentu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_1">
+      <prop type="x-reference">Lc24,1</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,1 Il primo giorno dopo il sabato, di buon mattino, si recarono alla tomba, portando con sé gli aromi che avevano preparato.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,1 Ma sa primu dii de sa cida, a mengianeddu, fiant andadas a su sepulcru, pighendi·sì avatu is aromatus chi iant aprontau.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_2">
+      <prop type="x-reference">Lc24,2</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,2 Trovarono la pietra rotolata via dal sepolcro;</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,2 E iant agatau sa pedra arrumbulada de su sepulcru,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_3">
+      <prop type="x-reference">Lc24,3</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,3 ma, entrate, non trovarono il corpo del Signore Gesù.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,3 ma, intradas, no iant agatau su corpus de su Sennori Gesùs.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_4">
+      <prop type="x-reference">Lc24,4</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,4 Mentre erano ancora incerte, ecco due uomini apparire vicino a loro in vesti sfolgoranti.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,4 E fiat acuntèssiu ca, impetantis chi no sciant ita ndi pentzai, ecu duus òminis si ddis fiant postus a costau cun unu bestiri lampiosu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_5">
+      <prop type="x-reference">Lc24,5</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,5 Essendosi le donne impaurite e avendo chinato il volto a terra, essi dissero loro: "Perché cercate tra i morti colui che è vivo?</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,5 E sendi ca issas si ndi fiant atzicadas e nci incrubànt sa faci a terra, issus ddis iant narau: «Poita seis circhendi a su chi est biu in mesu de is mortus?</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_6">
+      <prop type="x-reference">Lc24,6</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,6 Non è qui, è risuscitato. Ricordatevi come vi parlò quando era ancora in Galilea,</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,6 No est innoi, ma est arresuscitau. Arregordai·sì cumenti s’iat fueddau candu fiat ancora in Galilea,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_7">
+      <prop type="x-reference">Lc24,7</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,7 dicendo che bisognava che il Figlio dell'uomo fosse consegnato in mano ai peccatori, che fosse crocifisso e risuscitasse il terzo giorno".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,7 narendi ca tocàt chi su Fillu de s’òmini fessit intregau in manus de òminis pecadoris, chi fessit incravau a sa gruxi e arresuscitessit a sa de tres diis».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_8">
+      <prop type="x-reference">Lc24,8</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,8 Ed esse si ricordarono delle sue parole.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,8 E issas si fiant arregordadas de is paràulas suas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_9">
+      <prop type="x-reference">Lc24,9</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,9 E, tornate dal sepolcro, annunziarono tutto questo agli Undici e a tutti gli altri.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,9 E, torradas de su sepulcru, iant annuntziau totu custas cosas a is Ùndixi e a totu is àterus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_10">
+      <prop type="x-reference">Lc24,10</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,10 Erano Maria di Màgdala, Giovanna e Maria di Giacomo. Anche le altre che erano insieme lo raccontarono agli apostoli.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,10 Fiant Maria de Màgdala, Giuanna e Maria de Giacu e is àteras chi fiant cun issas; e ddis contànt custas cosas a is apòstulus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_11">
+      <prop type="x-reference">Lc24,11</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,11 Quelle parole parvero loro come un vaneggiamento e non credettero ad esse.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,11 Ma a issus custus fueddus ddis fiant partus che unu dillìriu e no ddis crèiant.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_12">
+      <prop type="x-reference">Lc24,12</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,12 Pietro tuttavia corse al sepolcro e chinatosi vide solo le bende. E tornò a casa pieno di stupore per l'accaduto.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,12 E Pedru, si ndi fiat pesau, iat curtu a su sepulcru e incrubendi·sì, iat bistu sceti is fascas. E si ndi fiat andau a domu spantau, de su chi fiat acuntèssiu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_13">
+      <prop type="x-reference">Lc24,13</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,13 Ed ecco in quello stesso giorno due di loro erano in cammino per un villaggio distante circa sette miglia da Gerusalemme, di nome Emmaus,</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,13 E ecu, sa pròpiu dii duus de issus fiant andendi a una bidda chi ddi narànt Emmaus, chi fiat a sessanta stàdius de Gerusalemmi,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_14">
+      <prop type="x-reference">Lc24,14</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,14 e conversavano di tutto quello che era accaduto.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,14 e arrexonànt intre issus de totu custas cosas chi fiant acuntèssias.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_15">
+      <prop type="x-reference">Lc24,15</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,15 Mentre discorrevano e discutevano insieme, Gesù in persona si accostò e camminava con loro.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,15 E fiat acuntèssiu ca, in s’interis chi fiant arrexonendi e discutendi, Gesùs in personi si fiat acostiau e caminàt cun issus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_16">
+      <prop type="x-reference">Lc24,16</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,16 Ma i loro occhi erano incapaci di riconoscerlo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,16 Ma is ogus insoru fiant annapaus po no ddu connòsciri.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_17">
+      <prop type="x-reference">Lc24,17</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,17 Ed egli disse loro: "Che sono questi discorsi che state facendo fra voi durante il cammino?". Si fermarono, col volto triste;</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,17 E issu ddis iat narau: «Ita funt custus arrexonus chi seis fendi intre bosàterus caminendi?» E si fiant firmaus, a cara trista.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_18">
+      <prop type="x-reference">Lc24,18</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,18 uno di loro, di nome Clèopa, gli disse: "Tu solo sei così forestiero in Gerusalemme da non sapere ciò che vi è accaduto in questi giorni?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,18 E unu de issus, Clèopa/Cleofà, arrespundendi, ddi iat narau: «De totus is stràngius in Gerusalemmi, tui sceti no sciis su chi ddoi est acuntèssiu in custas diis?».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_19">
+      <prop type="x-reference">Lc24,19</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,19 Domandò: "Che cosa?". Gli risposero: "Tutto ciò che riguarda Gesù Nazareno, che fu profeta potente in opere e in parole, davanti a Dio e a tutto il popolo;</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,19 E ddis iat narau: «Ita cosas?». E dd’iant arrespustu: «Is cosas chi pertocant a Gesùs su Nazarenu, chi fiat unu profeta poderosu in òperas e paràulas ananti a Deus e a totu su pòpulu;</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_20">
+      <prop type="x-reference">Lc24,20</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,20 come i sommi sacerdoti e i nostri capi lo hanno consegnato per farlo condannare a morte e poi l'hanno crocifisso.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,20 e comenti is sacerdotus majoris e is capus nostus dd’ant intregau po ddu fàiri cundennai a morti e dd’ant incravau a sa gruxi.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_21">
+      <prop type="x-reference">Lc24,21</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,21 Noi speravamo che fosse lui a liberare Israele; con tutto ciò son passati tre giorni da quando queste cose sono accadute.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,21 Ma nosu fiaus in sa spera chi fessit issu su chi depiat arrescatai a Israeli; e in prus a totu custu, oi est sa de tres diis de candu custas cosas funt acuntèssias.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_22">
+      <prop type="x-reference">Lc24,22</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,22 Ma alcune donne, delle nostre, ci hanno sconvolti; recatesi al mattino al sepolcro</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,22 Ma fintzas unas cantu fèminas, de is nostas, si nd’ant fatu spantai: funt andadas a bonu mengianu a su sepulcru</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_23">
+      <prop type="x-reference">Lc24,23</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,23 e non avendo trovato il suo corpo, son venute a dirci di aver avuto anche una visione di angeli, i quali affermano che egli è vivo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,23 e sigomenti su corpus suu no nd’ant agatau, funt bènnias narendi de àiri bistu àngiulus, chi narànt ca issu est biu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_24">
+      <prop type="x-reference">Lc24,24</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,24 Alcuni dei nostri sono andati al sepolcro e hanno trovato come avevan detto le donne, ma lui non l'hanno visto".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,24 E unus cantu de is chi fiant cun nosu funt andaus a su sepulcru e ant agatau saici cumenti iant narau is fèminas; ma a issu no dd’ant bistu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_25">
+      <prop type="x-reference">Lc24,25</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,25 Ed egli disse loro: "Stolti e tardi di cuore nel credere alla parola dei profeti!</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,25 E issu ddis iat narau: «O càdumus e grais de coru a crèiri a totu su chi iant narau is profetas!</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_26">
+      <prop type="x-reference">Lc24,26</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,26 Non bisognava che il Cristo sopportasse queste sofferenze per entrare nella sua gloria?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,26 No tocàt chi su Cristu patessit custas cosas po intrai in sa glòria sua?»</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_27">
+      <prop type="x-reference">Lc24,27</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,27 E cominciando da Mosè e da tutti i profeti spiegò loro in tutte le Scritture ciò che si riferiva a lui.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,27 E cumentzendi de Mosè e de totu is profetas, ddis iat spiegau in totu is Scrituras is cosas chi pertocant a issu etotu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_28">
+      <prop type="x-reference">Lc24,28</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,28 Quando furon vicini al villaggio dove erano diretti, egli fece come se dovesse andare più lontano.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,28 E si fiant acostaus a sa bidda a innui fiant andendi e issu iat fatu cumenti chi sighessit a innantis.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_29">
+      <prop type="x-reference">Lc24,29</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,29 Ma essi insistettero: "Resta con noi perché si fa sera e il giorno già volge al declino". Egli entrò per rimanere con loro.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,29 Ma issus dd’iant apretau narendi: «Abarra cun nosu, ca est scurighendi e sa dii est giai calendi». E issu fiat intrau po abarrai cun issus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_30">
+      <prop type="x-reference">Lc24,30</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,30 Quando fu a tavola con loro, prese il pane, disse la benedizione, lo spezzò e lo diede loro.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,30 E fiat acuntèssiu ca, candu si fiat postu in sa mesa cun issus, pigau su pani, dd’iat beneixu e, segau, si ddu apurriat.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_31">
+      <prop type="x-reference">Lc24,31</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,31 Ed ecco si aprirono loro gli occhi e lo riconobbero. Ma lui sparì dalla loro vista.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,31 Tandu si ddis fiant abertus is ogus e dd’iant connotu; ma issu fiat sparèssiu de ananti insoru.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_32">
+      <prop type="x-reference">Lc24,32</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,32 Ed essi si dissero l'un l'altro: "Non ci ardeva forse il cuore nel petto mentre conversava con noi lungo il cammino, quando ci spiegava le Scritture?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,32 E issus iant narau s’unu a s’àteru: «Ellus no fiat abruxendi su coru nostu candu si fueddàt in su caminu, candu s’aberiat is Scrituras?»</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_33">
+      <prop type="x-reference">Lc24,33</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,33 E partirono senz'indugio e fecero ritorno a Gerusalemme, dove trovarono riuniti gli Undici e gli altri che erano con loro,</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,33 E in cuss’ora etotu si ndi fiant pesaus de sa mesa, fiant torraus a Gerusalemmi e iant agatau arreunius a is Ùndixi e a is àterus chi fiant cun issus,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_34">
+      <prop type="x-reference">Lc24,34</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,34 i quali dicevano: "Davvero il Signore è risorto ed è apparso a Simone".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,34 narendi: «De a berus su Sennori est arresuscitau e est aparèssiu a Simoni».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_35">
+      <prop type="x-reference">Lc24,35</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,35 Essi poi riferirono ciò che era accaduto lungo la via e come l'avevano riconosciuto nello spezzare il pane.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,35 E issus contànt su chi fiat acuntèssiu in su caminu e cumenti dd’iant connotu candu fiat seghendi su pani.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_36">
+      <prop type="x-reference">Lc24,36</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,36 Mentre essi parlavano di queste cose, Gesù in persona apparve in mezzo a loro e disse: "Pace a voi!".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,36 E in s’interis chi fiant chistionendi/fueddendi de custas cosas, Gesùs etotu si fiat postu in mesu a issus e ddis iat narau: «Paxi a bosàterus!».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_37">
+      <prop type="x-reference">Lc24,37</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,37 Stupiti e spaventati credevano di vedere un fantasma.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,37 Tandu atzicaus ddis iat pigau una timoria manna, creiant ca fiant biendi unu spìridu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_38">
+      <prop type="x-reference">Lc24,38</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,38 Ma egli disse: "Perché siete turbati, e perché sorgono dubbi nel vostro cuore?</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,38 E issu ddis iat narau: «Poita seis avolotaus, e poita si pesant dudas in su coru bostu?</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_39">
+      <prop type="x-reference">Lc24,39</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,39 Guardate le mie mani e i miei piedi: sono proprio io! Toccatemi e guardate; un fantasma non ha carne e ossa come vedete che io ho".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,39 Castiai is manus mias e is peis mius: ca seu pròpiu deu! Tocai·mì e castiai; ca unu spìridu no tenit carri e ossus, cumenti bieis ca ddus portu deu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_40">
+      <prop type="x-reference">Lc24,40</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,40 Dicendo questo, mostrò loro le mani e i piedi.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,40 E narau custu, ddis iat ammostau is manus e is peis.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_41">
+      <prop type="x-reference">Lc24,41</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,41 Ma poiché per la grande gioia ancora non credevano ed erano stupefatti, disse: "Avete qui qualche cosa da mangiare?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,41 Ma sendi ca po su prexu ancora no creiant e si ndi spantànt, ddis iat narau: «Ndi teneis cosa de papai innoi?»</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_42">
+      <prop type="x-reference">Lc24,42</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,42 Gli offrirono una porzione di pesce arrostito;</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,42 E issus ddi iant donau unu tancu de pisci arrustiu;</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_43">
+      <prop type="x-reference">Lc24,43</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,43 egli lo prese e lo mangiò davanti a loro.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,43 issu dd’iat pigau e si dd’iat papau ananti insoru.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_44">
+      <prop type="x-reference">Lc24,44</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,44 Poi disse: "Sono queste le parole che vi dicevo quando ero ancora con voi: bisogna che si compiano tutte le cose scritte su di me nella Legge di Mosè, nei Profeti e nei Salmi".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,44 A pustis ddis iat narau: «Custas funt is paràulas mias chi bosi ia narau candu fia ancora cun bosàterus: tocat chi si cumprant totu is cosas scritas in contu miu in sa Lei de Mosè, in is Profetas e in is Sàlmus».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_45">
+      <prop type="x-reference">Lc24,45</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,45 Allora aprì loro la mente all'intelligenza delle Scritture e disse:</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,45 Insaras iat abertu sa menti insoru po cumprèndiri is Scrituras.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_46">
+      <prop type="x-reference">Lc24,46</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,46 "Così sta scritto: il Cristo dovrà patire e risuscitare dai morti il terzo giorno</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,46 E ddis iat narau: «Aici est scritu chi su Cristu patessit e arresuscitessit de is mortus a sa de tres diis,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_47">
+      <prop type="x-reference">Lc24,47</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,47 e nel suo nome saranno predicati a tutte le genti la conversione e il perdono dei peccati, cominciando da Gerusalemme.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,47 e chi, in nòmini suu, si predichessit a totu is natzionis sa cunversioni po su perdonu de is pecaus, cumentzendi de Gerusalemmi.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_48">
+      <prop type="x-reference">Lc24,48</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,48 Di questo voi siete testimoni.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,48 Bosàterus seis testimòngius de custas cosas.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_49">
+      <prop type="x-reference">Lc24,49</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,49 E io manderò su di voi quello che il Padre mio ha promesso; ma voi restate in città, finché non siate rivestiti di potenza dall'alto".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,49 E ecu, deu mandu asuba de bosàterus sa promissa de Babbu miu; ma bosàterus abarrai in sa citadi fintzas a candu siais bestius de potèntzia de artu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_50">
+      <prop type="x-reference">Lc24,50</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,50 Poi li condusse fuori verso Betània e, alzate le mani, li benedisse.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,50 Tandu nci ddus iat portaus a foras fintzas acanta de Betània e, artziadas is manus, ddus iat beneixus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_51">
+      <prop type="x-reference">Lc24,51</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,51 Mentre li benediceva, si staccò da loro e fu portato verso il cielo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,51 E fiat acuntèssiu ca, impetantis chi ddus beneixiat, si fiat stesiau de issus e nci fiat portau a celu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_52">
+      <prop type="x-reference">Lc24,52</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,52 Ed essi, dopo averlo adorato, tornarono a Gerusalemme con grande gioia;</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,52 E issus dd’iant adorau, e a pustis fiant torraus a Gerusalemmi cun prexu mannu;</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Lc24_53">
+      <prop type="x-reference">Lc24,53</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Lc24,53 e stavano sempre nel tempio lodando Dio.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Lc24,53 e fiant a totora in su tèmpiu beneixendi a Deus.</seg>
+      </tuv>
+    </tu>
   </body>
 </tmx>
