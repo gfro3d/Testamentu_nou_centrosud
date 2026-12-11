@@ -28,31 +28,12 @@
       ]
     },
     "Luca_it_sc_centro_sud.tmx": {
-      "sha256": "7f6845066faa5a58b78d7deaff3aa90c38b88b819cb64be7cbaa8eb452701d69",
-      "units": 1082,
+      "sha256": "97211261222ee060acf23df03b922b492c3829b2cc155afa85abdae46f0fc08d",
+      "units": 1101,
       "first": "Lc1,1",
       "last": "Lc24,53",
       "excluded_references": [
         "Lc17,36",
-        "Lc22,53",
-        "Lc22,54",
-        "Lc22,55",
-        "Lc22,56",
-        "Lc22,57",
-        "Lc22,58",
-        "Lc22,59",
-        "Lc22,60",
-        "Lc22,61",
-        "Lc22,62",
-        "Lc22,63",
-        "Lc22,64",
-        "Lc22,65",
-        "Lc22,66",
-        "Lc22,67",
-        "Lc22,68",
-        "Lc22,69",
-        "Lc22,70",
-        "Lc22,71",
         "Lc23,17"
       ]
     },
