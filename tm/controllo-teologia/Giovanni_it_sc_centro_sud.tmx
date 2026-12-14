@@ -1,13 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tmx version="1.4">
-  <header creationtool="crea-tmx-vangeli" creationtoolversion="1.0" segtype="paragraph" o-tmf="PlainText" adminlang="it-IT" srclang="it-IT" datatype="PlainText">
+  <header creationtool="gospel-tmx-sync" creationtoolversion="1.0" segtype="paragraph" o-tmf="PlainText" adminlang="it-IT" srclang="it-IT" datatype="PlainText">
     <prop type="x-target-variant">centro_sud</prop>
-    <note>Giovanni capitolo 1 completo: 51 versetti.</note>
   </header>
   <body>
     <tu tuid="Gv1_1">
       <prop type="x-reference">Gv1,1</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,1 In principio era il Verbo, il Verbo era presso Dio e il Verbo era Dio.</seg>
       </tuv>
@@ -17,7 +15,6 @@
     </tu>
     <tu tuid="Gv1_2">
       <prop type="x-reference">Gv1,2</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,2 Egli era in principio presso Dio:</seg>
       </tuv>
@@ -27,7 +24,6 @@
     </tu>
     <tu tuid="Gv1_3">
       <prop type="x-reference">Gv1,3</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,3 tutto è stato fatto per mezzo di lui, e senza di lui niente è stato fatto di tutto ciò che esiste.</seg>
       </tuv>
@@ -37,7 +33,6 @@
     </tu>
     <tu tuid="Gv1_4">
       <prop type="x-reference">Gv1,4</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,4 In lui era la vita e la vita era la luce degli uomini;</seg>
       </tuv>
@@ -47,7 +42,6 @@
     </tu>
     <tu tuid="Gv1_5">
       <prop type="x-reference">Gv1,5</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,5 la luce splende nelle tenebre, ma le tenebre non l'hanno accolta.</seg>
       </tuv>
@@ -57,7 +51,6 @@
     </tu>
     <tu tuid="Gv1_6">
       <prop type="x-reference">Gv1,6</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,6 Venne un uomo mandato da Dio e il suo nome era Giovanni.</seg>
       </tuv>
@@ -67,7 +60,6 @@
     </tu>
     <tu tuid="Gv1_7">
       <prop type="x-reference">Gv1,7</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,7 Egli venne come testimone per rendere testimonianza alla luce, perché tutti credessero per mezzo di lui.</seg>
       </tuv>
@@ -77,7 +69,6 @@
     </tu>
     <tu tuid="Gv1_8">
       <prop type="x-reference">Gv1,8</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,8 Egli non era la luce, ma doveva render testimonianza alla luce.</seg>
       </tuv>
@@ -87,7 +78,6 @@
     </tu>
     <tu tuid="Gv1_9">
       <prop type="x-reference">Gv1,9</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,9 Veniva nel mondo la luce vera, quella che illumina ogni uomo.</seg>
       </tuv>
@@ -97,7 +87,6 @@
     </tu>
     <tu tuid="Gv1_10">
       <prop type="x-reference">Gv1,10</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,10 Egli era nel mondo, e il mondo fu fatto per mezzo di lui, eppure il mondo non lo riconobbe.</seg>
       </tuv>
@@ -107,7 +96,6 @@
     </tu>
     <tu tuid="Gv1_11">
       <prop type="x-reference">Gv1,11</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,11 Venne fra la sua gente, ma i suoi non l'hanno accolto.</seg>
       </tuv>
@@ -117,7 +105,6 @@
     </tu>
     <tu tuid="Gv1_12">
       <prop type="x-reference">Gv1,12</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,12 A quanti però l'hanno accolto, ha dato potere di diventare figli di Dio: a quelli che credono nel suo nome,</seg>
       </tuv>
@@ -127,7 +114,6 @@
     </tu>
     <tu tuid="Gv1_13">
       <prop type="x-reference">Gv1,13</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,13 i quali non da sangue, né da volere di carne, né da volere di uomo, ma da Dio sono stati generati.</seg>
       </tuv>
@@ -137,7 +123,6 @@
     </tu>
     <tu tuid="Gv1_14">
       <prop type="x-reference">Gv1,14</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,14 E il Verbo si fece carne e venne ad abitare in mezzo a noi; e noi vedemmo la sua gloria, gloria come di unigenito dal Padre, pieno di grazia e di verità.</seg>
       </tuv>
@@ -147,7 +132,6 @@
     </tu>
     <tu tuid="Gv1_15">
       <prop type="x-reference">Gv1,15</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,15 Giovanni gli rende testimonianza e grida: "Ecco l'uomo di cui io dissi: Colui che viene dopo di me mi è passato avanti, perché era prima di me".</seg>
       </tuv>
@@ -157,7 +141,6 @@
     </tu>
     <tu tuid="Gv1_16">
       <prop type="x-reference">Gv1,16</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,16 Dalla sua pienezza noi tutti abbiamo ricevuto e grazia su grazia.</seg>
       </tuv>
@@ -167,7 +150,6 @@
     </tu>
     <tu tuid="Gv1_17">
       <prop type="x-reference">Gv1,17</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,17 Perché la legge fu data per mezzo di Mosè, la grazia e la verità vennero per mezzo di Gesù Cristo.</seg>
       </tuv>
@@ -177,7 +159,6 @@
     </tu>
     <tu tuid="Gv1_18">
       <prop type="x-reference">Gv1,18</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,18 Dio nessuno l'ha mai visto: proprio il Figlio unigenito, che è nel seno del Padre, lui lo ha rivelato.</seg>
       </tuv>
@@ -187,7 +168,6 @@
     </tu>
     <tu tuid="Gv1_19">
       <prop type="x-reference">Gv1,19</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,19 E questa è la testimonianza di Giovanni, quando i Giudei gli inviarono da Gerusalemme sacerdoti e leviti a interrogarlo: "Chi sei tu?".</seg>
       </tuv>
@@ -197,7 +177,6 @@
     </tu>
     <tu tuid="Gv1_20">
       <prop type="x-reference">Gv1,20</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,20 Egli confessò e non negò, e confessò: "Io non sono il Cristo".</seg>
       </tuv>
@@ -207,7 +186,6 @@
     </tu>
     <tu tuid="Gv1_21">
       <prop type="x-reference">Gv1,21</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,21 Allora gli chiesero: "Che cosa dunque? Sei Elia?". Rispose: "Non lo sono". "Sei tu il profeta?". Rispose: "No".</seg>
       </tuv>
@@ -217,7 +195,6 @@
     </tu>
     <tu tuid="Gv1_22">
       <prop type="x-reference">Gv1,22</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,22 Gli dissero dunque: "Chi sei? Perché possiamo dare una risposta a coloro che ci hanno mandato. Che cosa dici di te stesso?".</seg>
       </tuv>
@@ -227,7 +204,6 @@
     </tu>
     <tu tuid="Gv1_23">
       <prop type="x-reference">Gv1,23</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,23 Rispose: "Io sono voce di uno che grida nel deserto: Preparate la via del Signore, come disse il profeta Isaia".</seg>
       </tuv>
@@ -237,7 +213,6 @@
     </tu>
     <tu tuid="Gv1_24">
       <prop type="x-reference">Gv1,24</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,24 Essi erano stati mandati da parte dei farisei.</seg>
       </tuv>
@@ -247,7 +222,6 @@
     </tu>
     <tu tuid="Gv1_25">
       <prop type="x-reference">Gv1,25</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,25 Lo interrogarono e gli dissero: "Perché dunque battezzi se tu non sei il Cristo, né Elia, né il profeta?".</seg>
       </tuv>
@@ -257,7 +231,6 @@
     </tu>
     <tu tuid="Gv1_26">
       <prop type="x-reference">Gv1,26</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,26 Giovanni rispose loro: "Io battezzo con acqua, ma in mezzo a voi sta uno che voi non conoscete,</seg>
       </tuv>
@@ -267,7 +240,6 @@
     </tu>
     <tu tuid="Gv1_27">
       <prop type="x-reference">Gv1,27</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,27 uno che viene dopo di me, al quale io non son degno di sciogliere il legaccio del sandalo".</seg>
       </tuv>
@@ -277,7 +249,6 @@
     </tu>
     <tu tuid="Gv1_28">
       <prop type="x-reference">Gv1,28</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,28 Questo avvenne in Betània, al di là del Giordano, dove Giovanni stava battezzando.</seg>
       </tuv>
@@ -287,7 +258,6 @@
     </tu>
     <tu tuid="Gv1_29">
       <prop type="x-reference">Gv1,29</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,29 Il giorno dopo, Giovanni vedendo Gesù venire verso di lui disse: "Ecco l'agnello di Dio, ecco colui che toglie il peccato del mondo!</seg>
       </tuv>
@@ -297,7 +267,6 @@
     </tu>
     <tu tuid="Gv1_30">
       <prop type="x-reference">Gv1,30</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,30 Ecco colui del quale io dissi: Dopo di me viene un uomo che mi è passato avanti, perché era prima di me.</seg>
       </tuv>
@@ -307,7 +276,6 @@
     </tu>
     <tu tuid="Gv1_31">
       <prop type="x-reference">Gv1,31</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,31 Io non lo conoscevo, ma sono venuto a battezzare con acqua perché egli fosse fatto conoscere a Israele".</seg>
       </tuv>
@@ -317,7 +285,6 @@
     </tu>
     <tu tuid="Gv1_32">
       <prop type="x-reference">Gv1,32</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,32 Giovanni rese testimonianza dicendo: "Ho visto lo Spirito scendere come una colomba dal cielo e posarsi su di lui.</seg>
       </tuv>
@@ -327,7 +294,6 @@
     </tu>
     <tu tuid="Gv1_33">
       <prop type="x-reference">Gv1,33</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,33 Io non lo conoscevo, ma chi mi ha inviato a battezzare con acqua mi aveva detto: L'uomo sul quale vedrai scendere e rimanere lo Spirito è colui che battezza in Spirito Santo.</seg>
       </tuv>
@@ -337,7 +303,6 @@
     </tu>
     <tu tuid="Gv1_34">
       <prop type="x-reference">Gv1,34</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,34 E io ho visto e ho reso testimonianza che questi è il Figlio di Dio".</seg>
       </tuv>
@@ -347,7 +312,6 @@
     </tu>
     <tu tuid="Gv1_35">
       <prop type="x-reference">Gv1,35</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,35 Il giorno dopo Giovanni stava ancora là con due dei suoi discepoli</seg>
       </tuv>
@@ -357,7 +321,6 @@
     </tu>
     <tu tuid="Gv1_36">
       <prop type="x-reference">Gv1,36</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,36 e, fissando lo sguardo su Gesù che passava, disse: "Ecco l'agnello di Dio!".</seg>
       </tuv>
@@ -367,7 +330,6 @@
     </tu>
     <tu tuid="Gv1_37">
       <prop type="x-reference">Gv1,37</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,37 E i due discepoli, sentendolo parlare così, seguirono Gesù.</seg>
       </tuv>
@@ -377,7 +339,6 @@
     </tu>
     <tu tuid="Gv1_38">
       <prop type="x-reference">Gv1,38</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,38 Gesù allora si voltò e, vedendo che lo seguivano, disse: "Che cercate?". Gli risposero: "Rabbi (che significa maestro), dove abiti?".</seg>
       </tuv>
@@ -387,7 +348,6 @@
     </tu>
     <tu tuid="Gv1_39">
       <prop type="x-reference">Gv1,39</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,39 Disse loro: "Venite e vedrete". Andarono dunque e videro dove abitava e quel giorno si fermarono presso di lui; erano circa le quattro del pomeriggio.</seg>
       </tuv>
@@ -397,7 +357,6 @@
     </tu>
     <tu tuid="Gv1_40">
       <prop type="x-reference">Gv1,40</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,40 Uno dei due che avevano udito le parole di Giovanni e lo avevano seguito, era Andrea, fratello di Simon Pietro.</seg>
       </tuv>
@@ -407,7 +366,6 @@
     </tu>
     <tu tuid="Gv1_41">
       <prop type="x-reference">Gv1,41</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,41 Egli incontrò per primo suo fratello Simone, e gli disse: "Abbiamo trovato il Messia (che significa il Cristo)"</seg>
       </tuv>
@@ -417,7 +375,6 @@
     </tu>
     <tu tuid="Gv1_42">
       <prop type="x-reference">Gv1,42</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,42 e lo condusse da Gesù. Gesù, fissando lo sguardo su di lui, disse: "Tu sei Simone, il figlio di Giovanni; ti chiamerai Cefa (che vuol dire Pietro)".</seg>
       </tuv>
@@ -427,7 +384,6 @@
     </tu>
     <tu tuid="Gv1_43">
       <prop type="x-reference">Gv1,43</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,43 Il giorno dopo Gesù aveva stabilito di partire per la Galilea; incontrò Filippo e gli disse: "Seguimi".</seg>
       </tuv>
@@ -437,7 +393,6 @@
     </tu>
     <tu tuid="Gv1_44">
       <prop type="x-reference">Gv1,44</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,44 Filippo era di Betsàida, la città di Andrea e di Pietro.</seg>
       </tuv>
@@ -447,7 +402,6 @@
     </tu>
     <tu tuid="Gv1_45">
       <prop type="x-reference">Gv1,45</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,45 Filippo incontrò Natanaèle e gli disse: "Abbiamo trovato colui del quale hanno scritto Mosè nella Legge e i Profeti, Gesù, figlio di Giuseppe di Nazaret".</seg>
       </tuv>
@@ -457,7 +411,6 @@
     </tu>
     <tu tuid="Gv1_46">
       <prop type="x-reference">Gv1,46</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,46 Natanaèle esclamò: "Da Nazaret può mai venire qualcosa di buono?". Filippo gli rispose: "Vieni e vedi".</seg>
       </tuv>
@@ -467,7 +420,6 @@
     </tu>
     <tu tuid="Gv1_47">
       <prop type="x-reference">Gv1,47</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,47 Gesù intanto, visto Natanaèle che gli veniva incontro, disse di lui: "Ecco davvero un Israelita in cui non c'è falsità".</seg>
       </tuv>
@@ -477,7 +429,6 @@
     </tu>
     <tu tuid="Gv1_48">
       <prop type="x-reference">Gv1,48</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,48 Natanaèle gli domandò: "Come mi conosci?". Gli rispose Gesù: "Prima che Filippo ti chiamasse, io ti ho visto quando eri sotto il fico".</seg>
       </tuv>
@@ -487,7 +438,6 @@
     </tu>
     <tu tuid="Gv1_49">
       <prop type="x-reference">Gv1,49</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,49 Gli replicò Natanaèle: "Rabbi, tu sei il Figlio di Dio, tu sei il re d'Israele!".</seg>
       </tuv>
@@ -497,7 +447,6 @@
     </tu>
     <tu tuid="Gv1_50">
       <prop type="x-reference">Gv1,50</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,50 Gli rispose Gesù: "Perché ti ho detto che ti avevo visto sotto il fico, credi? Vedrai cose maggiori di queste!".</seg>
       </tuv>
@@ -507,12 +456,236 @@
     </tu>
     <tu tuid="Gv1_51">
       <prop type="x-reference">Gv1,51</prop>
-      <prop type="x-target-variant">centro_sud</prop>
       <tuv xml:lang="it-IT">
         <seg>Gv1,51 Poi gli disse: "In verità, in verità vi dico: vedrete il cielo aperto e gli angeli di Dio salire e scendere sul Figlio dell'uomo".</seg>
       </tuv>
       <tuv xml:lang="sc">
         <seg>Gv1,51 E ddi iat narau: «In beridadi, in beridadi bosi naru: eis a biri su celu abertu e is àngiulus de Deus artziendi e calendi asuba de su Fillu de s'òmini».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_1">
+      <prop type="x-reference">Gv2,1</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,1 Tre giorni dopo, ci fu uno sposalizio a Cana di Galilea e c'era la madre di Gesù.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,1 E a sa de tres diis ddoi fiat una coja in Cana de Galilea e ddoi fiat sa mama de Gesùs.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_2">
+      <prop type="x-reference">Gv2,2</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,2 Fu invitato alle nozze anche Gesù con i suoi discepoli.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,2 Iant/Fiat cumbidau a sa coja fintzas a Gesùs e a /cun is discìpulus suus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_3">
+      <prop type="x-reference">Gv2,3</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,3 Nel frattempo, venuto a mancare il vino, la madre di Gesù gli disse: "Non hanno più vino".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,3 E ammancau su binu, sa mama ddi iiat narau a Gesùs: «No tenint (prus) binu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_4">
+      <prop type="x-reference">Gv2,4</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,4 E Gesù rispose: "Che ho da fare con te, o donna? Non è ancora giunta la mia ora".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,4 E Gesùs dd'iat narau: «Ita tocat a mei e a tui, o fèmina? No est ancora lòmpia s'ora mia».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_5">
+      <prop type="x-reference">Gv2,5</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,5 La madre dice ai servi: "Fate quello che vi dirà".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,5 Sa mama ddis iat narau a is tzeracus/serbidoris: «Fadei su chi bos’at a narai».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_6">
+      <prop type="x-reference">Gv2,6</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,6 Vi erano là sei giare di pietra per la purificazione dei Giudei, contenenti ciascuna due o tre barili.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,6 Ddoi iat ses zirus/còssius de perda postus po sa purificatzioni de is Giudeus, e onniunu ndi capiat de otanta a centu binti litrus/in onniunu capiat centu litrus.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_7">
+      <prop type="x-reference">Gv2,7</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,7 E Gesù disse loro: "Riempite d'acqua le giare"; e le riempirono fino all'orlo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,7 Gesùs ddis iat narau: «Prenei de àcua is zirus», e ddus iant prenus fintzas a s'oru.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_8">
+      <prop type="x-reference">Gv2,8</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,8 Disse loro di nuovo: "Ora attingete e portatene al maestro di tavola". Ed essi gliene portarono.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,8 E ddis iat narau: «Immoi piscai e portaide·ndi a su maistu de mesa». E issus ndi dd'iant portau.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_9">
+      <prop type="x-reference">Gv2,9</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,9 E come ebbe assaggiato l'acqua diventata vino, il maestro di tavola, che non sapeva di dove venisse (ma lo sapevano i servi che avevano attinto l'acqua), chiamò lo sposo</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,9 E candu su maistu de mesa iat tastau s'àcua chi si fiat fata binu,/furriada a binu e no sciiat de aundi fiat/ issu no sciiat de innui beniat, ma ddu sciiant is tzeracus chi iant piscau s'àcua, su maistu de mesa iat tzerriau a su sposu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_10">
+      <prop type="x-reference">Gv2,10</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,10 e gli disse: "Tutti servono da principio il vino buono e, quando sono un po' brilli, quello meno buono; tu invece hai conservato fino ad ora il vino buono".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,10 e ddi iat narau: «Totus serbint a printzìpiu su binu bonu e, candu funt imbriagus/ant bufau meda, ndi bogant su mesanu/de pagu calidadi; tui intamis as chistiu fintzas a immoi su binu bonu».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_11">
+      <prop type="x-reference">Gv2,11</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,11 Così Gesù diede inizio ai suoi miracoli in Cana di Galilea, manifestò la sua gloria e i suoi discepoli credettero in lui.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,11 Custu fiat su primu de is sinnus chi Gesùs iat fatu in Cana de Galilea, e iat manifestau sa glòria sua, e is discìpulus suus iant crètiu in issu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_12">
+      <prop type="x-reference">Gv2,12</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,12 Dopo questo fatto, discese a Cafarnao insieme con sua madre, i fratelli e i suoi discepoli e si fermarono là solo pochi giorni.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,12 A pustis de custu, issu fiat calau a Cafarnau impari a sa mama, a is fradis e a is discìpulus suus, e innia fiant abarraus pagu diis.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_13">
+      <prop type="x-reference">Gv2,13</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,13 Si avvicinava intanto la Pasqua dei Giudei e Gesù salì a Gerusalemme.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,13 E fiat acanta sa Pasca de is Giudeus, e Gesùs nci fiat artziau a Gerusalemmi.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_14">
+      <prop type="x-reference">Gv2,14</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,14 Trovò nel tempio gente che vendeva buoi, pecore e colombe, e i cambiavalute seduti al banco.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,14 E iat agatau in su tèmpiu genti bendendi bois, brebeis e columbas, e is cambiamunedas sètzius.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_15">
+      <prop type="x-reference">Gv2,15</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,15 Fatta allora una sferza di cordicelle, scacciò tutti fuori del tempio con le pecore e i buoi; gettò a terra il denaro dei cambiavalute e ne rovesciò i banchi,</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,15 E s'iat fatu un'aciotu de funixeddas e nci iat bogau a totus a foras de su tèmpiu, cun is brebeis e is bois; nci iat ghetau a terra su dinai de is cambiamunedas e nci iat furriau is mesas,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_16">
+      <prop type="x-reference">Gv2,16</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,16 e ai venditori di colombe disse: "Portate via queste cose e non fate della casa del Padre mio un luogo di mercato".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,16 e a is bendidoris de columbas ddis iat narau: «Pigaide·ndi custas cosas de innoi e no fatzais de sa domu de Babbu miu una domu de mercau».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_17">
+      <prop type="x-reference">Gv2,17</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,17 I discepoli si ricordarono che sta scritto: Lo zelo per la tua casa mi divora.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,17 Is discìpulus suus si fiant arregordaus ca est scritu: Su zelu po sa domu tua mi nci at a papai.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_18">
+      <prop type="x-reference">Gv2,18</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,18 Allora i Giudei presero la parola e gli dissero: "Quale segno ci mostri per fare queste cose?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,18 Insaras is Giudeus ddi iant arrespustu e ddi iant narau: «Ita sinnu s’ammostas a nosu ca fais custas cosas?».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_19">
+      <prop type="x-reference">Gv2,19</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,19 Rispose loro Gesù: "Distruggete questo tempio e in tre giorni lo farò risorgere".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,19 Ddis iat arrespustu e ddis iat narau Gesùs: «Sciusciaide·ndi custu santuàriu/tèmpiu e in tres diis ndi dd’apu a pesai».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_20">
+      <prop type="x-reference">Gv2,20</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,20 Gli dissero allora i Giudei: "Questo tempio è stato costruito in quarantasei anni e tu in tre giorni lo farai risorgere?".</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,20 Insaras is Giudeus iant narau: «Custu tèmpiu ddu ant frabicau in corantases annus e tui in tres diis ndi dd’as a pesai?».</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_21">
+      <prop type="x-reference">Gv2,21</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,21 Ma egli parlava del tempio del suo corpo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,21 Ma issu fiat chistionendi de su tèmpiu de su corpus suu.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_22">
+      <prop type="x-reference">Gv2,22</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,22 Quando poi fu risuscitato dai morti, i suoi discepoli si ricordarono che aveva detto questo, e credettero alla Scrittura e alla parola detta da Gesù.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,22 Candu duncas fiat stètiu arresuscitau de is mortus, is discìpulus suus si fiant arregordaus ca naràt custu, e iant crètiu a sa Scritura e a sa paràula chi Gesùs iat narau.</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_23">
+      <prop type="x-reference">Gv2,23</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,23 Mentre era a Gerusalemme per la Pasqua, durante la festa molti, vedendo i segni che faceva, credettero nel suo nome.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,23 In s'ìnteris chi fiat in Gerusalemmi in/po is dii de sa festa de sa Pasca, medas, biendi is sinnus chi faiat, iant crètiu in su nòmini suu. in is diis de sa festa de sa Pasca</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_24">
+      <prop type="x-reference">Gv2,24</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,24 Gesù però non si confidava con loro, perché conosceva tutti</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,24 Ma Gesùs no s’afidàt a issus ca ddus connosciat a totus,</seg>
+      </tuv>
+    </tu>
+    <tu tuid="Gv2_25">
+      <prop type="x-reference">Gv2,25</prop>
+      <tuv xml:lang="it-IT">
+        <seg>Gv2,25 e non aveva bisogno che qualcuno gli desse testimonianza su un altro, egli infatti sapeva quello che c'è in ogni uomo.</seg>
+      </tuv>
+      <tuv xml:lang="sc">
+        <seg>Gv2,25 e ca no teniat abbisòngiu chi calincunu donessit/ torressit testimonia asuba de s'òmini. Difatis issu sciiat su chi fiat in s'òmini. / Difatis issu sciiat a solu/giai/issu etotu sciiat su chi fiat in s’òmini.</seg>
       </tuv>
     </tu>
   </body>
