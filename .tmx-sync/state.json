@@ -38,10 +38,10 @@
       ]
     },
     "Giovanni_it_sc_centro_sud.tmx": {
-      "sha256": "1f1295a352f89bf1926e1ae6024efd7b6defe7370330e27d0e809952f0dcd84d",
-      "units": 51,
+      "sha256": "0c93b0bd7978c0749fcc7dda355447530a7f336e2f762a5e79a9f5778aeab03e",
+      "units": 76,
       "first": "Gv1,1",
-      "last": "Gv1,51",
+      "last": "Gv2,25",
       "excluded_references": []
     }
   }
