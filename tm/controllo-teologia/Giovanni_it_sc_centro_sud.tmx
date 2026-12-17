@@ -496,7 +496,7 @@
         <seg>Gv2,4 E Gesù rispose: "Che ho da fare con te, o donna? Non è ancora giunta la mia ora".</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,4 E Gesùs dd'iat narau: «Ita tocat a mei e a tui, fèmina? S’ora mia no est ancora lòmpia».</seg>
+        <seg>Gv2,4 E Gesùs ddi iat narau: «Ita tocat a mei e a tui, fèmina? S’ora mia no est ancora lòmpia».</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_5">
@@ -541,7 +541,7 @@
         <seg>Gv2,9 E come ebbe assaggiato l'acqua diventata vino, il maestro di tavola, che non sapeva di dove venisse (ma lo sapevano i servi che avevano attinto l'acqua), chiamò lo sposo</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,9 E cumenti su maistu de mesa iat tastau s'àcua chi si fiat fata binu, e no sciiat de aundi arribbat/ beniat, ma ddu sciiant is tzeracus chi iant piscau s'àcua, su maistu de mesa iat tzerriau a su sposu.</seg>
+        <seg>Gv2,9 E cumenti su maistu de mesa iat tastau s'àcua chi si fiat fata binu, e no sciiat de aundi arribbàt/ beniat, ma ddu sciiant is tzeracus chi iant piscau s'àcua, su maistu de mesa iat tzerriau a su sposu.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_10">
@@ -586,7 +586,7 @@
         <seg>Gv2,14 Trovò nel tempio gente che vendeva buoi, pecore e colombe, e i cambiavalute seduti al banco.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,14 E iat agatau in su tèmpiu genti bendendi bois, brebeis e columbas, e is cambiamunedas/dinari sètzius.</seg>
+        <seg>Gv2,14 E iat agatau in su tèmpiu a is chi fiant bendendi bois, brebeis e columbas, e a is cambiadinari sètzius.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_15">
@@ -595,7 +595,7 @@
         <seg>Gv2,15 Fatta allora una sferza di cordicelle, scacciò tutti fuori del tempio con le pecore e i buoi; gettò a terra il denaro dei cambiavalute e ne rovesciò i banchi,</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,15 E s'iat fatu un'aciotu de funixeddas e nci iat bogau a totus a foras de su tèmpiu, cun is brebeis e is bois; nci iat ghetau a terra su dinai de is cambiamunedas e nci iat furriau is mesas,</seg>
+        <seg>Gv2,15 E fatu un'aciotu de funixeddas, nci iat bogau a totus de su tèmpiu, cun is brebeis e is bois; a is cambiadinari ddis iat spartzinau is munedas e nci ddis iat furriau is mesas,</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_16">
@@ -604,7 +604,7 @@
         <seg>Gv2,16 e ai venditori di colombe disse: "Portate via queste cose e non fate della casa del Padre mio un luogo di mercato".</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,16 e a is bendidoris de columbas ddis iat narau: «Pigaide·ndi custas cosas de innoi e no fatzais de sa domu de Babbu miu una domu de mercau».</seg>
+        <seg>Gv2,16 e a is chi fiant bendendi is columbas ddis iat narau: «Pigaide·ndi custas cosas de innoi! De sa domu de Babbu miu no ndi fatzais una domu de mercau!».</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_17">
@@ -622,7 +622,7 @@
         <seg>Gv2,18 Allora i Giudei presero la parola e gli dissero: "Quale segno ci mostri per fare queste cose?".</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,18 Insaras is Giudeus ddi iant arrespustu e ddi iant narau: «Ita sinnu s’ammostas a nosu ca fais custas cosas?».</seg>
+        <seg>Gv2,18 Insaras is Giudeus iant pigau su fueddu e ddi iant narau: «Ita sinnu s’ammostas, giai ca ses fadendi custas cosas?».</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_19">
@@ -631,7 +631,7 @@
         <seg>Gv2,19 Rispose loro Gesù: "Distruggete questo tempio e in tre giorni lo farò risorgere".</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,19 Ddis iat arrespustu e ddis iat narau Gesùs: «Sciusciaide·ndi custu santuàriu/tèmpiu e in tres diis ndi dd’apu a pesai».</seg>
+        <seg>Gv2,19 Gesùs iat arrespustu e ddis iat narau: «Sciusciaide·ndi custu tèmpiu e in tres diis ndi dd’apu a pesai».</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_20">
@@ -640,7 +640,7 @@
         <seg>Gv2,20 Gli dissero allora i Giudei: "Questo tempio è stato costruito in quarantasei anni e tu in tre giorni lo farai risorgere?".</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,20 Insaras is Giudeus iant narau: «Custu tèmpiu ddu ant frabicau in corantases annus e tui in tres diis ndi dd’as a pesai?».</seg>
+        <seg>Gv2,20 Insaras is Giudeus iant narau: «In corantasès annus dd’ant fabricau custu tèmpiu, e tui in tres diis ndi dd’as a pesai?».</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_21">
@@ -649,7 +649,7 @@
         <seg>Gv2,21 Ma egli parlava del tempio del suo corpo.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,21 Ma issu fiat chistionendi de su tèmpiu de su corpus suu.</seg>
+        <seg>Gv2,21 Ma issu fiat narendi de su tèmpiu de su corpus suu.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_22">
@@ -658,7 +658,7 @@
         <seg>Gv2,22 Quando poi fu risuscitato dai morti, i suoi discepoli si ricordarono che aveva detto questo, e credettero alla Scrittura e alla parola detta da Gesù.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,22 Candu duncas fiat stètiu arresuscitau de is mortus, is discìpulus suus si fiant arregordaus ca naràt custu, e iant crètiu a sa Scritura e a sa paràula chi Gesùs iat narau.</seg>
+        <seg>Gv2,22 Duncas, candu fiat arresuscitau de is mortus, is discìpulus suus si fiant arregordaus ca iat narau custu, e iant crètiu a sa Scritura e a sa paràula chi iat narau Gesùs.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_23">
@@ -667,7 +667,7 @@
         <seg>Gv2,23 Mentre era a Gerusalemme per la Pasqua, durante la festa molti, vedendo i segni che faceva, credettero nel suo nome.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,23 In s'ìnteris chi fiat in Gerusalemmi in/po is diis de sa festa de sa Pasca, medas, biendi is sinnus chi faiat, iant crètiu in su nòmini suu. in is diis de sa festa de sa Pasca</seg>
+        <seg>Gv2,23 In s'ìnteris chi fiat in Gerusalemmi po sa Pasca, in is diis de sa festa, medas iant crètiu in su nòmini suu, biendi is sinnus chi faiat.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_24">
@@ -676,7 +676,7 @@
         <seg>Gv2,24 Gesù però non si confidava con loro, perché conosceva tutti</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,24 Ma Gesùs no s’afidàt a issus ca ddus connosciat a totus,</seg>
+        <seg>Gv2,24 Ma Gesùs no s’afidàt a issus, ca ddus connosciat a totus,</seg>
       </tuv>
     </tu>
     <tu tuid="Gv2_25">
@@ -685,7 +685,7 @@
         <seg>Gv2,25 e non aveva bisogno che qualcuno gli desse testimonianza su un altro, egli infatti sapeva quello che c'è in ogni uomo.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv2,25 e ca no teniat abbisòngiu chi calincunu donessit/ torressit testimonia asuba de s'òmini. Difatis issu sciiat su chi fiat in s'òmini. / Difatis issu sciiat a solu/giai/issu etotu sciiat su chi fiat in s’òmini.</seg>
+        <seg>Gv2,25 e ca no teniat abbisòngiu chi calincunu donessit testimonia de s'òmini: difatis issu etotu ddu sciiat su chi ddoi fiat in s'òmini.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv3_1">
