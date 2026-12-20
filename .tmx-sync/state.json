@@ -6,7 +6,7 @@
   "managed_output_directory": "tm/controllo-teologia",
   "outputs": {
     "Matteo_it_sc_centro_sud.tmx": {
-      "sha256": "6c6f0be828ea4f10879be06678b369b6247e488320774c6ebff80b680887f769",
+      "sha256": "3e5e89fd61bfd7fdbdb57fd82706080ddc5a854343ef93fd1ccc063056f8f2b5",
       "units": 1070,
       "first": "Mt1,1",
       "last": "Mt28,20",
@@ -28,7 +28,7 @@
       ]
     },
     "Luca_it_sc_centro_sud.tmx": {
-      "sha256": "12cc4e6ed035f1296a55b97589d46e442e33e1adaf45e098fe10f6a5c5b0d932",
+      "sha256": "56d9d84860e29c18a016cca7c4f8c6ef7293aa2f70ac2d735bbedc1d9ecf9d22",
       "units": 1101,
       "first": "Lc1,1",
       "last": "Lc24,53",
