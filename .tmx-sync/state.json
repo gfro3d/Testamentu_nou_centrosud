@@ -6,7 +6,7 @@
   "managed_output_directory": "tm/controllo-teologia",
   "outputs": {
     "Matteo_it_sc_centro_sud.tmx": {
-      "sha256": "7059440abf69837e92675aee24987165f972e28036ed59c347d8bdb111ebab63",
+      "sha256": "e0d5d92f1fcb2339014f131b75660e14ed9b93346a3d400f7ad423e0d0cf2a29",
       "units": 1070,
       "first": "Mt1,1",
       "last": "Mt28,20",
