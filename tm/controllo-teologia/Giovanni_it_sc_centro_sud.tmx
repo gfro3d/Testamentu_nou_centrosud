@@ -10,7 +10,7 @@
         <seg>Gv1,1 In principio era il Verbo, il Verbo era presso Dio e il Verbo era Dio.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,1 In printzìpiu fiat su Verbu, e su Verbu fiat cun Deus, e su Verbu fiat Deus.</seg>
+        <seg>Gv1,1 In printzìpiu fiat sa Paràula, e sa Paràula fiat cun Deus, e sa Paràula fiat Deus.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_2">
@@ -28,7 +28,7 @@
         <seg>Gv1,3 tutto è stato fatto per mezzo di lui, e senza di lui niente è stato fatto di tutto ciò che esiste.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,3 Totu s'est fatu po mesu de issu, e chene issu no s'est fata mancu una cosa, de su chi s'est fatu.</seg>
+        <seg>Gv1,3 Totu est stètiu fatu po mesu de issu, e chene issu peruna cosa de su chi esistit est stètia fata.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_4">
@@ -55,7 +55,7 @@
         <seg>Gv1,6 Venne un uomo mandato da Dio e il suo nome era Giovanni.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,6 Ddoi est stètiu un'òmini missu de Deus; su nòmini suu fiat Giuanni.</seg>
+        <seg>Gv1,6 Beneit un'òmini mandau de Deus; su nòmini suu fiat Giuanni.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_7">
@@ -82,7 +82,7 @@
         <seg>Gv1,9 Veniva nel mondo la luce vera, quella che illumina ogni uomo.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,9 Beniat a su mundu sa luxi bera, sa chi alluxentat ònnia òmini.</seg>
+        <seg>Gv1,9 Sa luxi bera, sa chi alluxentat ònnia òmini fiat benendi in su mundu.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_10">
@@ -91,7 +91,7 @@
         <seg>Gv1,10 Egli era nel mondo, e il mondo fu fatto per mezzo di lui, eppure il mondo non lo riconobbe.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,10 Issu fiat in su mundu, e su mundu s'est fatu po mesu de issu, e su mundu no dd'at connotu.</seg>
+        <seg>Gv1,10 Issu fiat in su mundu, e su mundu est stètiu fatu po mesu de issu, e su mundu no dd'at connotu.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_11">
@@ -118,7 +118,7 @@
         <seg>Gv1,13 i quali non da sangue, né da volere di carne, né da volere di uomo, ma da Dio sono stati generati.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,13 chi no de sànguni, ni de voluntadi de carri, ni de voluntadi de òmini, ma de Deus funt nàscius.</seg>
+        <seg>Gv1,13 chi no de sànguni, ni de voluntadi de carri, ni de voluntadi de òmini, ma de Deus funt stètius ingeneraus.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_14">
@@ -127,7 +127,7 @@
         <seg>Gv1,14 E il Verbo si fece carne e venne ad abitare in mezzo a noi; e noi vedemmo la sua gloria, gloria come di unigenito dal Padre, pieno di grazia e di verità.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,14 E su Verbu s'est fatu carri e s'est aposentau in mesu a nosu; e nosu eus cuntemplau sa glòria sua, glòria cumenti de su Fillu Ùnicu (chi ddi bènit) de su Babbu, prenu de gràtzia e de beridadi.</seg>
+        <seg>Gv1,14 E sa Paràula s'est fata carri e s'est aposentau in mesu a nosu; e nosu eus cuntemplau sa glòria sua, glòria cumenti de su Fillu Ùnicu (chi ddi bènit) de su Babbu, prenu de gràtzia e de beridadi.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_15">
@@ -136,7 +136,7 @@
         <seg>Gv1,15 Giovanni gli rende testimonianza e grida: "Ecco l'uomo di cui io dissi: Colui che viene dopo di me mi è passato avanti, perché era prima di me".</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,15 Giuanni testimoniat de issu e aboxinat narendi: «Fiat de issu chi naraia: "Su chi benit a pustis de mei mi nci est passau ananti, ca fiat innantis de mei"».</seg>
+        <seg>Gv1,15 Giuanni testimoniat de issu e aboxinat narendi: «Fiat de issu chi naraia/ia narau: "Su chi benit a pustis de mei mi nci est passau ananti, ca fiat innantis de mei"».</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_16">
@@ -271,7 +271,7 @@
         <seg>Gv1,30 Ecco colui del quale io dissi: Dopo di me viene un uomo che mi è passato avanti, perché era prima di me.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,30 Custu est su chi ia narau deu: “A pustis de mei benit un’òmini chi mi nci est passau ananti, ca fiat innantis de mei.</seg>
+        <seg>Gv1,30 Custu est su chi ia narau deu: “A pustis de mei benit un’òmini chi mi nc’est passau ananti, ca fiat innantis de mei.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_31">
@@ -343,7 +343,7 @@
         <seg>Gv1,38 Gesù allora si voltò e, vedendo che lo seguivano, disse: "Che cercate?". Gli risposero: "Rabbi (che significa maestro), dove abiti?".</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv1,38 Gesùs insaras si fiat furriau e, biendi ca ddi poniant infatu, ddis iat narau: «/ita seis circhendi?». Ddi iant arrespustu: «Rabbi (chi bolit narai Maistu), aundi abarras?».</seg>
+        <seg>Gv1,38 Gesùs insaras si fiat furriau e, biendi ca ddi poniant infatu, ddis iat narau: «ita seis circhendi?». Ddi iant arrespustu: «Rabbi (chi bolit narai Maistu), aundi abarras?».</seg>
       </tuv>
     </tu>
     <tu tuid="Gv1_39">
