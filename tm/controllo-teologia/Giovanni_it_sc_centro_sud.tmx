@@ -937,7 +937,7 @@
         <seg>Gv3,28 Voi stessi mi siete testimoni che ho detto: Non sono io il Cristo, ma io sono stato mandato innanzi a lui.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv3,28 Bosàterus etotu mi donais testimonia ca apu narau: “Deu no seu su Cristu”, ma ca seu missu ananti a issu/ca deu no seu su Cristu, ma ca seu stètiu mandau innantis a issu. .</seg>
+        <seg>Gv3,28 Bosàterus etotu/mi seis testimongius ca apu narau: “No seu Deu su Cristu, ma ca seu stètiu mandau innantis de issu”.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv3_29">
@@ -955,7 +955,7 @@
         <seg>Gv3,30 Egli deve crescere e io invece diminuire.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv3,30 A issu ddi tocat a crèsciri, e a mei a smenguai».</seg>
+        <seg>Gv3,30 A issu ddi tocat a crèsciri, e a mei a menguai».</seg>
       </tuv>
     </tu>
     <tu tuid="Gv3_31">
@@ -964,7 +964,7 @@
         <seg>Gv3,31 Colui che viene dall'alto è al di sopra di tutti; ma chi viene dalla terra, appartiene alla terra e parla della terra. Chi viene dal cielo è al di sopra di tutti.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv3,31 Chini benit de susu/s'artu est asuba de totus; chini est de sa terra est de sa terra e fueddat de sa terra. Chini benit de su celu est asuba de totus.</seg>
+        <seg>Gv3,31 Su chi benit de s'artu est asuba de totus. Chini est de sa terra est de sa terra e fueddat de sa terra. Chini benit de su celu est asuba de totus.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv3_32">
@@ -973,7 +973,7 @@
         <seg>Gv3,32 Egli attesta ciò che ha visto e udito, eppure nessuno accetta la sua testimonianza;</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv3,32 Issu testimoniat su chi at bistu e intèndiu/Su chi at bistu e intèndiu, custu testimoniat, ma nemus arricit sa testimonia sua.</seg>
+        <seg>Gv3,32 Su chi at bistu e intèndiu, custu testimoniat, e nemus arricit sa testimonia sua.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv3_33">
@@ -982,7 +982,7 @@
         <seg>Gv3,33 chi però ne accetta la testimonianza, certifica che Dio è veritiero.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv3,33 Chini at arriciu/Ma chini at arriciu sa testimonia sua at cunfirmau ca Deus est beridadi/beridadosu. ;</seg>
+        <seg>Gv3,33 Chini at arriciu sa testimonia sua at cunfirmau ca Deus est beridadosu.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv3_34">
@@ -991,7 +991,7 @@
         <seg>Gv3,34 Infatti colui che Dio ha mandato proferisce le parole di Dio e dà lo Spirito senza misura.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv3,34 Difatis cussu chi Deus at mandau narat is paràulas de Deus, ca donat su Spìridu chene mesura.</seg>
+        <seg>Gv3,34 Ca su chi Deus at mandau narat is paràulas de Deus, ca donat su Spìridu chene mesura.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv3_35">
@@ -1000,7 +1000,7 @@
         <seg>Gv3,35 Il Padre ama il Figlio e gli ha dato in mano ogni cosa.</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv3,35 Su Babbu stimat a su Fillu e dd’at donau in manu ònnia cosa.</seg>
+        <seg>Gv3,35 Su Babbu stimat a su Fillu e dd’at postu ònnia cosa in manu.</seg>
       </tuv>
     </tu>
     <tu tuid="Gv3_36">
@@ -1009,7 +1009,7 @@
         <seg>Gv3,36 Chi crede nel Figlio ha la vita eterna; chi non obbedisce al Figlio non vedrà la vita, ma l'ira di Dio incombe su di lui".</seg>
       </tuv>
       <tuv xml:lang="sc">
-        <seg>Gv3,36 Chini creit in su Fillu tenit sa vida eterna; ma chini no obbidit a su Fillu no at a biri sa vida, antzis s’airu de Deus abarrat asuba de issu/ddi abarrat asuba.</seg>
+        <seg>Gv3,36 Chini creit in su Fillu tenit sa vida eterna; ma chini no obbidit no at a biri sa vida ma s’airu de Deus abarrat asuba de issu.</seg>
       </tuv>
     </tu>
   </body>
