@@ -16064,8 +16064,8 @@ issu t'at a aprontai su caminu.</seg>
       <tuv lang="it">
         <seg>9,19&lt;s0/&gt;Essi risposero: "Per alcuni Giovanni il Battista, per altri Elia, per altri uno degli antichi&lt;s1/&gt;profeti che è risorto".</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20260908T072646Z" creationid="giuan" creationdate="20260908T072646Z">
-        <seg>9,19  E issus iant arrespustu: «Giuanni su Batista, àterus Elias, e àterus unu de is profetas antigus chi est arrisuscitau».</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261223T114919Z" creationid="giuan" creationdate="20260908T072646Z">
+        <seg>9,19  E issus iant arrespustu: «Giuanni su Batista, àterus Elias, e àterus unu de is profetas antigus chi est arresuscitau».</seg>
       </tuv>
     </tu>
     <tu>
@@ -16094,6 +16094,14 @@ issu t'at a aprontai su caminu.</seg>
     </tu>
     <tu>
       <tuv lang="it">
+        <seg>9,20&lt;s0/&gt;Allora domandò: "Ma voi chi dite che io sia?".</seg>
+      </tuv>
+      <tuv lang="sc" changeid="giuan" changedate="20261223T114954Z" creationid="giuan" creationdate="20261223T114954Z">
+        <seg>Lc9,20 Insaras ddis iat preguntau: «Ma bosatèrus chini narais ca seu deu?».</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="it">
         <seg>9,20&lt;s0/&gt;Ed ecco una donna, che soffriva d'emorragia da dodici anni, gli si accostò alle spalle e toccò il lembo del suo mantello.</seg>
       </tuv>
       <tuv lang="sc" changeid="giuan" changedate="20260402T071736Z" creationid="giuan" creationdate="20260402T071736Z">
@@ -16105,8 +16113,8 @@ issu t'at a aprontai su caminu.</seg>
       <tuv lang="it">
         <seg>9,21&lt;s0/&gt;Egli allora ordinò loro severamente di non riferirlo a nessuno.</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20260908T073907Z" creationid="giuan" creationdate="20260908T073907Z">
-        <seg>9,21  Ma issu ddus iat ameletzaus e ddis iat cumandau a no narai nudda a nemus.</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261223T115049Z" creationid="giuan" creationdate="20260908T073907Z">
+        <seg>9,21  Ma issu ddus iat amonestaus e ddis iat cumandau a no narai nudda a nemus.</seg>
       </tuv>
     </tu>
     <tu>
@@ -16122,8 +16130,8 @@ issu t'at a aprontai su caminu.</seg>
       <tuv lang="it">
         <seg>9,22&lt;s0/&gt;"Il Figlio dell'uomo, disse, deve soffrire molto, essere riprovato dagli anziani, dai sommi&lt;s1/&gt;sacerdoti e dagli scribi, esser messo a morte e risorgere il terzo giorno".</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20261109T073817Z" creationid="giuan" creationdate="20260908T074618Z">
-        <seg>9,22  «Su Fillu de s’omini» iat narau «depit patiri meda, depit èssi arrefudau de is mannus, de is sacerdotus majoris e de is scribas, depit èssiri bociu e a sa de tres diis  èssiri arrisuscitau».</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261223T115121Z" creationid="giuan" creationdate="20260908T074618Z">
+        <seg>9,22  «Su Fillu de s’omini» iat narau «depit patiri meda, depit èssi arrefudau de is mannus, de is sacerdotus majoris e de is scribas, depit èssiri bociu e a sa de tres diis  èssiri arresuscitau».</seg>
       </tuv>
     </tu>
     <tu>
@@ -19987,8 +19995,8 @@ Osanna in su prus artu de is celus!».
       <tuv lang="it">
         <seg>Pietro, prendendo la parola, rispose: "Il Cristo&lt;s1/&gt;di Dio".</seg>
       </tuv>
-      <tuv lang="sc" changeid="giuan" changedate="20260908T072928Z" creationid="giuan" creationdate="20260908T072928Z">
-        <seg>9,20  Insaras iat preguntau: «Ma bosàterus chini narais ca seu deu?». E Pedru iat arrespostu: «Su Cristu de Deus».</seg>
+      <tuv lang="sc" changeid="giuan" changedate="20261223T115008Z" creationid="giuan" creationdate="20260908T072928Z">
+        <seg> E Pedru iat arrespostu: «Su Cristu de Deus».</seg>
       </tuv>
     </tu>
     <tu>
