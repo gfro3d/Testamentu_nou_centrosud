@@ -15,7 +15,7 @@
       ]
     },
     "Marco_it_sc_centro_sud.tmx": {
-      "sha256": "37332f1c791f5489624dc73f8c179f507b41f76ce650da83505308d9f769abbd",
+      "sha256": "dc5f0b775b3fe23bc5faf9edffebf7390453600632ef612caaf1a2d3e6969513",
       "units": 670,
       "first": "Mc1,1",
       "last": "Mc16,20",
@@ -28,7 +28,7 @@
       ]
     },
     "Luca_it_sc_centro_sud.tmx": {
-      "sha256": "877dbf99e91ddc8fc7af20485df8a64d675f3cfd524178f892388c0d555c155e",
+      "sha256": "aa18948890b63e3a8c84987e27693a9d6d76f13db2e2fa2fb0a3943f8589772e",
       "units": 1101,
       "first": "Lc1,1",
       "last": "Lc24,53",
